@@ -757,7 +757,7 @@ dialog::backdrop { background: #17172ea8; }
 .collections .collection-intro h3 { font-size: clamp(42px, 5vw, 79px); line-height: .98; }
 .collections .collection-copy p { color: var(--quiet); max-width: 34ch; }
 .collections .scene {
-  background: var(--scene-paper);
+  background: transparent;
   border-radius: 0;
   isolation: isolate;
   overflow: hidden;
