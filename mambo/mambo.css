@@ -7,7 +7,7 @@
 }
 
 :root {
-  --paper: #f7f6f2;
+  --paper: #ffffff;
   --ink: #191818;
   --quiet: #54514d;
   --blue: #2624d7;
@@ -462,7 +462,7 @@ dialog::backdrop { background: #17172ea8; }
 .collection:first-of-type{margin-top:clamp(32px,5vw,70px)}
 .collection-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,32%);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(26px,4vw,60px)}
 .collection-name{font-size:clamp(17px,1.5vw,22px);font-weight:600;margin-bottom:16px;letter-spacing:-.015em;color:var(--quiet)}
-.collection-intro h3{font-size:clamp(52px,8vw,126px);line-height:.94;letter-spacing:-.052em;text-wrap:initial}
+.collection-intro h3{font-size:clamp(50px,6.2vw,98px);line-height:.94;letter-spacing:-.052em;text-wrap:initial}
 .collection-copy p{font-size:clamp(19px,1.85vw,28px);line-height:1.23;letter-spacing:-.022em;max-width:34ch}
 .collection-copy .text-link{margin-top:16px}
 .food .coffee-art{aspect-ratio:1.85}
@@ -485,7 +485,7 @@ dialog::backdrop { background: #17172ea8; }
 .wedding-demo-body h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.1;letter-spacing:-.035em;margin-top:12px}
 .wedding-demo-message{margin-top:20px}
 .studio p{max-width:21ch;font-size:clamp(42px,6.5vw,96px);line-height:1}
-@media(max-width:760px){.collection-intro{grid-template-columns:1fr;gap:18px}.collection-intro h3{font-size:clamp(45px,10.7vw,80px)}.collection-name{margin-bottom:9px}.collection-copy p{max-width:42ch}.collection-copy .text-link{margin-top:8px}.food .coffee-art{aspect-ratio:1.2}.food .coffee-art img{object-position:right center}.collection-caption{align-items:flex-start}.food-caption{flex-direction:column;gap:3px}.wedding-art{grid-template-columns:1fr;min-height:0;padding:32px 22px 42px;gap:30px}.wedding-editorial{font-size:clamp(38px,8vw,55px);flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px;justify-self:center;justify-content:center;text-align:center}.wedding-amp{font-size:1.2em}.invitation{min-height:420px;width:min(100%,320px)}.invitation-names{font-size:56px}.studio p{font-size:clamp(38px,9vw,66px)}}
+@media(max-width:760px){.collection-intro{grid-template-columns:1fr;gap:18px}.collection-intro h3{font-size:clamp(42px,9.4vw,70px)}.collection-name{margin-bottom:9px}.collection-copy p{max-width:42ch}.collection-copy .text-link{margin-top:8px}.food .coffee-art{aspect-ratio:1.2}.food .coffee-art img{object-position:right center}.collection-caption{align-items:flex-start}.food-caption{flex-direction:column;gap:3px}.wedding-art{grid-template-columns:1fr;min-height:0;padding:32px 22px 42px;gap:30px}.wedding-editorial{font-size:clamp(38px,8vw,55px);flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px;justify-self:center;justify-content:center;text-align:center}.wedding-amp{font-size:1.2em}.invitation{min-height:420px;width:min(100%,320px)}.invitation-names{font-size:56px}.studio p{font-size:clamp(38px,9vw,66px)}}
 @media(max-width:350px){.collection-intro h3{font-size:42px}.wedding-art{padding-inline:16px}.invitation{padding:20px 14px}.collection-caption{flex-wrap:wrap;gap:5px}}
 
 /* Campaign imagery: generated editorial product photography. */
@@ -501,31 +501,18 @@ dialog::backdrop { background: #17172ea8; }
 @media(max-width:760px){.work.collections{margin-top:18px}.food-campaign{grid-template-columns:1fr;gap:24px}.food-campaign .loyalty-art{aspect-ratio:1}.collection-caption{flex-wrap:wrap}}
 
 
-/* The stage stays in the document flow while its two visual layers move. */
+/* An intrinsic slot keeps the transparent product art stable during scroll. */
 .type-line { display: block; }
 
 .scene {
   position: relative;
-  isolation: isolate;
-  width: 100%;
-  height: clamp(220px, 65vw, 760px);
-  max-height: 73svh;
+  height: clamp(230px, 71vw, 780px);
+  max-height: 77svh;
 }
-
-.scene-matte {
-  position: absolute;
-  inset: 0;
-  background: var(--scene-color);
-}
-
-.business { --scene-color: #e1ebe4; }
-.food { --scene-color: #f4e3ea; }
-.weddings { --scene-color: #eae5d9; }
 
 .scene img {
   position: absolute;
-  inset: 6%;
-  width: 88%;
-  height: 88%;
+  inset: 0;
+  padding-block: clamp(10px, 1.2vw, 20px);
   object-fit: contain;
 }
