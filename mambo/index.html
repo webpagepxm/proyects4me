@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f6f2">
-  <meta name="description" content="MAMBO es un estudio digital independiente en México. Creamos sitios, experiencias de fidelización y herramientas para negocios independientes.">
-  <title>MAMBO — Diseño digital con ritmo</title>
+  <meta name="description" content="Tarjetas digitales, menús y fidelización para restaurantes, e invitaciones de boda. Diseño digital hecho para compartir.">
+  <title>MAMBO — Hecho para compartir</title>
   <link rel="preload" href="assets/familjen-grotesk-variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="mambo.css">
-  <script src="mambo.js" defer></script>
+  <link rel="stylesheet" href="mambo.css?v=editorial1">
+  <script src="mambo.js?v=editorial1" defer></script>
 </head>
 <body id="inicio">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -35,9 +35,9 @@
       <a class="wordmark" href="#inicio" aria-label="MAMBO, inicio" translate="no">MAMBO</a>
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menú <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
       <nav class="navigation" id="navigation" aria-label="Principal">
-        <a href="#work">Proyectos</a>
-        <a href="#services">Servicios</a>
-        <a href="#about">Estudio</a>
+        <a href="#business">Tarjetas</a>
+        <a href="#food">Restaurantes</a>
+        <a href="#weddings">Bodas</a>
       </nav>
       <a class="header-contact" href="#contact">Hablemos <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
     </div>
@@ -46,10 +46,10 @@
   <main id="main" tabindex="-1">
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-intro">
-        <h1 id="hero-title">Diseño digital<br>con ritmo.</h1>
+        <h1 id="hero-title">Hecho para<br>compartir.</h1>
         <div class="hero-aside">
-          <p>Creamos sitios y herramientas digitales para negocios independientes.</p>
-          <a class="text-link" href="#work">Ver proyectos <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+          <p>Tarjetas digitales, experiencias para restaurantes e invitaciones para los días que importan.</p>
+          <a class="text-link" href="#work">Explorar colecciones <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
         </div>
       </div>
       <picture class="hero-art">
@@ -58,78 +58,73 @@
       </picture>
     </section>
 
-    <section class="work shell" id="work" aria-labelledby="work-title">
-      <div class="section-heading">
-        <h2 class="display" id="work-title">Proyectos</h2>
-        <p>Tres maneras de hacer más fácil lo cotidiano.</p>
-      </div>
-      <article class="feature">
-        <div class="case-art coffee-art">
-          <img src="assets/buen-dia.webp" srcset="assets/buen-dia-768.webp 768w, assets/buen-dia.webp 1536w" sizes="(max-width: 640px) 94vw, 92vw" width="1536" height="1024" loading="lazy" decoding="async" alt="La tarjeta de fidelización de Buen Día en un celular junto a una taza de café.">
+    <section class="work shell collections" id="work" aria-labelledby="work-title">
+      <h2 class="collection-overview" id="work-title">Tres formas de compartir.</h2>
+      <article class="collection business" id="business" aria-labelledby="business-title">
+        <div class="collection-intro">
+          <div><p class="collection-name" lang="en">Business</p><h3 id="business-title">Tu negocio,<br>en un enlace.</h3></div>
+          <div class="collection-copy"><p>Una tarjeta que puedes llevar a todas partes. Comparte tu contacto, servicios y redes sin imprimir nada.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="Tarjeta digital o micrositio" aria-haspopup="dialog">Quiero mi tarjeta <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div>
         </div>
-        <div class="case-caption">
-          <div>
-            <h3 translate="no">Buen Día</h3>
-            <p>Concepto de fidelización para cafeterías.</p>
-          </div>
-          <button class="text-link" type="button" data-dialog="demo" aria-haspopup="dialog">Probar la demo <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
-        </div>
+        <div class="case-art presence-art"><img src="assets/presencia.webp" width="960" height="640" loading="lazy" decoding="async" alt="Una tarjeta coral y su versión digital en un celular sobre un fondo verde."></div>
+        <div class="collection-caption"><span>Tarjetas digitales · Micrositios profesionales</span><span>Concepto visual</span></div>
       </article>
 
-      <div class="case-grid">
-        <article>
-          <div class="case-art workshop-art">
-            <img src="assets/torre.webp" width="960" height="640" loading="lazy" decoding="async" alt="El sistema de órdenes de Torre Fuerte en una tableta junto a una llave de taller.">
+      <article class="collection food" id="food" aria-labelledby="food-title">
+        <div class="collection-intro">
+          <div><p class="collection-name" lang="en">Food</p><h3 id="food-title">Que vuelvan<br>por más.</h3></div>
+          <div class="collection-copy"><p>Deja que tus clientes descubran el menú, encuentren tu restaurante y tengan una razón para volver.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="Menú digital o fidelización" aria-haspopup="dialog">Para mi restaurante <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div>
+        </div>
+        <div class="case-art coffee-art"><img src="assets/buen-dia.webp" srcset="assets/buen-dia-768.webp 768w, assets/buen-dia.webp 1536w" sizes="(max-width: 640px) 94vw, 92vw" width="1536" height="1024" loading="lazy" decoding="async" alt="Concepto Buen Día: tarjeta de fidelización en un celular junto a una taza de café."></div>
+        <div class="collection-caption food-caption"><div><span>Menús digitales · Fidelización · Micrositios</span><small>Buen Día, concepto de cafetería</small></div><button class="text-link" type="button" data-dialog="demo" aria-haspopup="dialog">Probar la demo <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div>
+      </article>
+
+      <article class="collection weddings" id="weddings" aria-labelledby="weddings-title">
+        <div class="collection-intro">
+          <div><p class="collection-name" lang="en">Weddings</p><h3 id="weddings-title">Un día<br>inolvidable.</h3></div>
+          <div class="collection-copy"><p>Una invitación tan personal como su historia. Comparte la fecha, la ubicación y los detalles de su boda en un solo lugar.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="Invitación digital de boda" aria-haspopup="dialog">Diseñar nuestra invitación <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div>
+        </div>
+        <div class="wedding-art">
+          <div class="wedding-editorial" aria-hidden="true"><span>El comienzo</span><span class="wedding-amp">&amp;</span><span>de todo.</span></div>
+          <div class="invitation">
+            <p class="invitation-note">Nos casamos</p>
+            <p class="invitation-names">Elena<br><i>&amp;</i> Mateo</p>
+            <div class="invitation-divider" aria-hidden="true">✳</div>
+            <p class="invitation-date">18 de septiembre, 2027</p>
+            <p class="invitation-place">Oaxaca, México</p>
+            <button class="invitation-action" type="button" data-dialog="wedding-demo" aria-haspopup="dialog">Ver invitación</button>
           </div>
-          <div class="case-caption">
-            <div>
-              <h3 translate="no">Torre Fuerte</h3>
-              <p>Gestión de un taller de motocicletas.</p>
-            </div>
-            <a class="case-link" href="../torre-fuerte-demo/" aria-label="Ver la demo de Torre Fuerte"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
-          </div>
-        </article>
-        <article>
-          <div class="case-art presence-art">
-            <img src="assets/presencia.webp" width="960" height="640" loading="lazy" decoding="async" alt="Una tarjeta coral y su versión digital en un celular sobre un fondo verde.">
-          </div>
-          <div class="case-caption">
-            <div>
-              <h3>Presencia digital</h3>
-              <p>Concepto de micrositios y tarjetas para negocios independientes.</p>
-            </div>
-          </div>
-        </article>
-      </div>
+        </div>
+        <div class="collection-caption"><span>Invitaciones interactivas · Confirmación de asistencia · Ubicación</span><span>Invitación de muestra</span></div>
+      </article>
     </section>
 
     <section class="services shell" id="services" aria-labelledby="services-title">
-      <h2 id="services-title" class="display">Lo que<br>hacemos.</h2>
+      <h2 id="services-title" class="display">A tu<br>manera.</h2>
       <div class="service-list">
         <details name="services">
           <summary>Tarjetas y micrositios <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>Tus servicios, ubicación y contacto en un solo enlace que puedes compartir desde el celular.</p>
+          <p>Una presencia digital personalizada para compartir contacto, servicios, ubicación y redes desde un enlace.</p>
         </details>
         <details name="services">
-          <summary>Fidelización y menús <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>Tu menú al alcance de la mano y una tarjeta que premia a quienes vuelven.</p>
+          <summary>Restaurantes y cafeterías <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Menús digitales, páginas gastronómicas y experiencias de fidelización. Podemos incorporar enlaces a tu sistema de reservaciones.</p>
         </details>
         <details name="services">
-          <summary>Sistemas a medida <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>Reservas, órdenes y clientes en herramientas pensadas para cómo trabajas.</p>
+          <summary>Bodas <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Invitaciones personalizadas con su historia, programa, ubicación y confirmación de asistencia según el alcance acordado.</p>
         </details>
       </div>
     </section>
 
     <section class="studio shell" id="about" aria-labelledby="studio-title">
       <h2 id="studio-title">El estudio</h2>
-      <p><span translate="no">MAMBO</span> es un estudio digital independiente en&nbsp;México.</p>
+      <p>Diseño digital para lo que vale la pena compartir.</p>
     </section>
   </main>
 
   <footer class="contact" id="contact">
     <div class="shell">
-      <h2 class="display">Hagamos<br>algo juntos.</h2>
+      <h2 class="display">Hagamos<br>algo tuyo.</h2>
       <button class="outline-button" type="button" data-dialog="contact-dialog" aria-haspopup="dialog">Cuéntanos tu idea <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
       <div class="footer-base">
         <a class="wordmark" href="#inicio" aria-label="MAMBO, volver al inicio" translate="no">MAMBO</a>
@@ -158,6 +153,22 @@
     </div>
   </dialog>
 
+  <dialog id="wedding-demo" aria-labelledby="wedding-demo-title">
+    <div class="dialog-body wedding-demo-body">
+      <form class="dialog-close" method="dialog"><button class="icon-button" aria-label="Cerrar invitación"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+      <p class="invitation-note">Invitación de muestra</p>
+      <h2 id="wedding-demo-title">Elena &amp; Mateo</h2>
+      <p>18 de septiembre, 2027 · Oaxaca, México</p>
+      <p class="wedding-demo-message">Nos encantaría compartir este día contigo.</p>
+      <form id="wedding-rsvp" class="brief">
+        <label for="guest-response">¿Nos acompañas?</label>
+        <select id="guest-response" required><option value="">Selecciona una respuesta</option><option value="yes">Sí, ahí estaré</option><option value="no">No podré asistir</option></select>
+        <button class="solid-button" type="submit">Simular confirmación</button>
+      </form>
+      <p id="wedding-status" class="feedback" role="status">Ejemplo ficticio; no se guardan datos ni se envían confirmaciones.</p>
+    </div>
+  </dialog>
+
   <dialog id="contact-dialog" aria-labelledby="contact-title">
     <div class="dialog-body">
       <form class="dialog-close" method="dialog"><button class="icon-button" aria-label="Cerrar contacto"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
@@ -169,8 +180,8 @@
         <label for="service">¿Qué necesitas?</label>
         <select id="service" name="service">
           <option>Tarjeta digital o micrositio</option>
-          <option>Fidelización o menú</option>
-          <option>Sistema a medida</option>
+          <option>Menú digital o fidelización</option>
+          <option>Invitación digital de boda</option>
         </select>
         <label for="idea">Tu idea</label>
         <textarea id="idea" name="idea" rows="3" maxlength="1600" autocomplete="off" required></textarea>

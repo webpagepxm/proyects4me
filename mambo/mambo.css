@@ -466,3 +466,40 @@ dialog::backdrop { background: #17172ea8; }
   .hero h1 { font-size: 43px; }
   .enhanced .header-inner { column-gap: 12px; }
 }
+
+/* Editorial collections: one distinct product scene per chapter. */
+.collection-overview{font-size:clamp(21px,2.4vw,34px);font-weight:600;letter-spacing:-.025em;border-bottom:1px solid var(--rule);padding-bottom:16px}
+.collection{margin-top:clamp(72px,10vw,148px);scroll-margin-top:16px}
+.collection:first-of-type{margin-top:clamp(32px,5vw,70px)}
+.collection-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,32%);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(26px,4vw,60px)}
+.collection-name{font-size:clamp(17px,1.5vw,22px);font-weight:600;margin-bottom:16px;letter-spacing:-.015em;color:var(--quiet)}
+.collection-intro h3{font-size:clamp(52px,8vw,126px);line-height:.94;letter-spacing:-.052em;text-wrap:initial}
+.collection-copy p{font-size:clamp(19px,1.85vw,28px);line-height:1.23;letter-spacing:-.022em;max-width:34ch}
+.collection-copy .text-link{margin-top:16px}
+.business .presence-art{aspect-ratio:1.85;background:#d5e5ae}
+.business .presence-art img{object-position:50% 50%}
+.food .coffee-art{aspect-ratio:1.85}
+.food .coffee-art img{object-position:50% 65%}
+.collection-caption{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:clamp(14px,1.1vw,17px);line-height:1.4;color:var(--quiet)}
+.collection-caption small{display:block;font-size:inherit;margin-top:5px}
+.food-caption .text-link{border:0;font-size:clamp(16px,1.4vw,21px);flex:none}
+.wedding-art{display:grid;grid-template-columns:1fr 1fr;align-items:center;justify-items:center;gap:clamp(30px,6vw,90px);min-height:clamp(500px,59vw,820px);padding:clamp(36px,7vw,96px);background:#ded6c2;color:#453a32;overflow:hidden}
+.wedding-editorial{font-family:Georgia,'Times New Roman',serif;font-size:clamp(40px,6.2vw,96px);line-height:.97;letter-spacing:-.06em;display:flex;flex-direction:column;align-items:flex-start;justify-self:start;font-weight:400}
+.wedding-amp{font-style:italic;font-size:1.6em;line-height:1.04;color:#a34633}
+.invitation{width:min(100%,380px);min-height:460px;background:#f9f5e9;color:#453a32;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;padding:clamp(24px,4vw,50px);box-shadow:0 16px 38px #33241920;border:1px solid #c7ba9f}
+.invitation-note{font-size:14px;letter-spacing:.13em;text-transform:uppercase;font-weight:500}
+.invitation-names{font-family:Georgia,'Times New Roman',serif;font-size:clamp(42px,5.3vw,75px);line-height:.96;letter-spacing:-.05em}
+.invitation-names i{font-size:.67em;font-weight:400;color:#a34633}
+.invitation-divider{font-size:24px;color:#a34633}
+.invitation-date,.invitation-place{font-size:16px;line-height:1.25}
+.invitation-action{min-height:44px;margin-top:12px;padding:9px 18px;border:1px solid #453a32;background:transparent;color:#453a32;font-size:16px}
+.invitation-action:hover{background:#453a32;color:#fff}
+.wedding-demo-body{background:#f9f5e9;color:#453a32}
+.wedding-demo-body h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.1;letter-spacing:-.035em;margin-top:12px}
+.wedding-demo-message{margin-top:20px}
+.studio p{max-width:21ch;font-size:clamp(42px,6.5vw,96px);line-height:1}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){@media(min-width:761px){.collection .case-art img{animation:collection-travel linear both;animation-timeline:view();animation-range:entry 0% exit 100%}.invitation{animation:invitation-travel linear both;animation-timeline:view();animation-range:entry 0% cover 45%}}}}
+@keyframes collection-travel{from{scale:1.045}to{scale:1}}
+@keyframes invitation-travel{from{transform:translateY(24px)}to{transform:translateY(0)}}
+@media(max-width:760px){.collection-intro{grid-template-columns:1fr;gap:18px}.collection-intro h3{font-size:clamp(45px,10.7vw,80px)}.collection-name{margin-bottom:9px}.collection-copy p{max-width:42ch}.collection-copy .text-link{margin-top:8px}.business .presence-art,.food .coffee-art{aspect-ratio:1.2}.food .coffee-art img{object-position:right center}.collection-caption{align-items:flex-start}.food-caption{flex-direction:column;gap:3px}.wedding-art{grid-template-columns:1fr;min-height:0;padding:32px 22px 42px;gap:30px}.wedding-editorial{font-size:clamp(38px,8vw,55px);flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px;justify-self:center;justify-content:center;text-align:center}.wedding-amp{font-size:1.2em}.invitation{min-height:420px;width:min(100%,320px)}.invitation-names{font-size:56px}.studio p{font-size:clamp(38px,9vw,66px)}}
+@media(max-width:350px){.collection-intro h3{font-size:42px}.wedding-art{padding-inline:16px}.invitation{padding:20px 14px}.collection-caption{flex-wrap:wrap;gap:5px}}

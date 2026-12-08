@@ -31,7 +31,14 @@ mobile.addEventListener("change", () => closeMenu());
 
 document.querySelectorAll("[data-dialog]").forEach((trigger) => {
   const dialog = document.getElementById(trigger.dataset.dialog);
-  trigger.addEventListener("click", () => dialog.showModal());
+  trigger.addEventListener("click", () => {
+    if (trigger.dataset.service) {
+      const select = document.getElementById("service");
+      select.value = trigger.dataset.service;
+      select.dispatchEvent(new Event("input", { bubbles: true }));
+    }
+    dialog.showModal();
+  });
 });
 
 const stampButton = document.getElementById("stamp");
@@ -109,4 +116,13 @@ copy.addEventListener("click", async () => {
     result.select();
     status.textContent = "Seleccionamos el mensaje para que puedas copiarlo.";
   }
+});
+
+const weddingRsvp = document.getElementById("wedding-rsvp");
+weddingRsvp.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const response = document.getElementById("guest-response").value;
+  document.getElementById("wedding-status").textContent = response === "yes"
+    ? "¡Gracias! Así se vería una confirmación. Es una simulación; no se envió ningún dato."
+    : "Respuesta registrada solo en esta demostración. No se envió ningún dato.";
 });
