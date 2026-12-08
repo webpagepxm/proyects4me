@@ -550,3 +550,25 @@ dialog::backdrop { background: #17172ea8; }
   .hero-intro { gap: 15px; }
   .business .collection-intro { gap: 12px; margin-bottom: 12px; }
 }
+
+.business { --collection-accent: #07614a; }
+.food { --collection-accent: #ad1654; }
+.weddings { --collection-accent: #795027; }
+
+.collection .collection-name, .collection-intro h3, .collection .text-link {
+  color: var(--collection-accent);
+}
+
+.collection-name::before {
+  content: "";
+  display: inline-block;
+  width: .48em;
+  height: .48em;
+  margin-right: .58em;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: .12em;
+}
+
+.collection .text-link:hover { color: var(--ink); }
+.collection .collection-caption { justify-content: flex-end; }
