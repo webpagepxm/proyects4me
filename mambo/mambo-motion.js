@@ -63,7 +63,7 @@ function initializeMotion(gsap, ScrollTrigger) {
 
     const overview = document.querySelector(".collection-overview");
     revealOnEntry(overview, "mambo-collections-entry")
-      ?.from(overview, { y: 18 * distance, opacity: 0.28 });
+      ?.from(overview, { y: 18 * distance, opacity: 0.74 });
 
     document.querySelectorAll(".collection").forEach((chapter) => {
       const intro = chapter.querySelector(".collection-intro");
@@ -74,8 +74,8 @@ function initializeMotion(gsap, ScrollTrigger) {
 
       revealOnEntry(intro, `mambo-${chapter.id}-heading`)
         ?.addLabel("heading")
-        .from(lines, { y: 24 * distance, opacity: 0.25, stagger: 0.075 }, "heading")
-        .from(description, { y: 14 * distance, opacity: 0.42 }, "heading+=0.16");
+        .from(lines, { y: 24 * distance, opacity: 0.74, stagger: 0.075 }, "heading")
+        .from(description, { y: 14 * distance, opacity: 0.86 }, "heading+=0.16");
 
       // Entry supplies the brief stagger while the image position follows the scroll.
       revealOnEntry(scene, `mambo-${chapter.id}-entry`)
@@ -86,7 +86,7 @@ function initializeMotion(gsap, ScrollTrigger) {
         scrollTrigger: {
           id: `mambo-${chapter.id}`,
           trigger: scene,
-          start: "top 92%",
+          start: "clamp(top 92%)",
           end: "bottom 10%",
           scrub,
         },
@@ -102,7 +102,7 @@ function initializeMotion(gsap, ScrollTrigger) {
 
     const servicesTitle = document.getElementById("services-title");
     revealOnEntry(servicesTitle, "mambo-services-entry")
-      ?.from(servicesTitle, { y: 18 * distance, opacity: 0.32 });
+      ?.from(servicesTitle, { y: 18 * distance, opacity: 0.74 });
 
     // Text wrapping and expanding services move trigger positions.
     let refreshFrame;
