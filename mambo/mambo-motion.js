@@ -34,7 +34,7 @@ function initializeMotion(gsap, ScrollTrigger) {
 
     const { desktop } = conditions;
     const scrub = desktop ? 0.16 : true;
-    const distance = desktop ? 1 : 0.6;
+    const distance = desktop ? 1 : 0.74;
     const [openingLine, closingLine] = document.querySelectorAll(".hero .type-line");
 
     gsap.timeline({
@@ -48,8 +48,8 @@ function initializeMotion(gsap, ScrollTrigger) {
       },
     })
       .addLabel("leave")
-      .to(openingLine, { y: -9 * distance, duration: 1 }, "leave")
-      .to(closingLine, { y: -5 * distance, duration: 0.85 }, "leave+=0.15");
+      .to(openingLine, { y: -15 * distance, duration: 1 }, "leave")
+      .to(closingLine, { y: -8 * distance, duration: 0.85 }, "leave+=0.15");
 
     document.querySelectorAll(".collection").forEach((chapter) => {
       const intro = chapter.querySelector(".collection-intro");
@@ -67,26 +67,26 @@ function initializeMotion(gsap, ScrollTrigger) {
         },
       })
         .addLabel("typeset")
-        .fromTo(lines[0], { y: 5 * distance }, { y: 0, duration: 0.82 }, "typeset")
-        .fromTo(lines[1], { y: 10 * distance }, { y: 0, duration: 0.85 }, "typeset+=0.15");
+        .fromTo(lines[0], { y: 8 * distance }, { y: 0, duration: 0.82 }, "typeset")
+        .fromTo(lines[1], { y: 18 * distance }, { y: 0, duration: 0.85 }, "typeset+=0.15");
 
       gsap.timeline({
         defaults: { ease: "none" },
         scrollTrigger: {
           id: `mambo-${chapter.id}`,
           trigger: scene,
-          start: "top 95%",
-          end: "bottom 9%",
+          start: "top 92%",
+          end: "bottom 10%",
           scrub,
         },
       })
         .addLabel("approach", 0)
         .addLabel("depart", 0.62)
         .fromTo(image, {
-          scale: 1 - 0.025 * distance,
-          y: 12 * distance,
-        }, { scale: 1, y: 0, duration: 0.48 }, "approach")
-        .to(image, { y: -7 * distance, duration: 0.38 }, "depart");
+          scale: 1 - 0.10 * distance,
+          y: 25 * distance,
+        }, { scale: 1, y: 0, duration: 0.47 }, "approach")
+        .to(image, { scale: 1 - 0.018 * distance, y: -12 * distance, duration: 0.38 }, "depart");
     });
 
     // Text wrapping and expanding services move trigger positions.
