@@ -63,22 +63,19 @@ function initializeMotion(gsap, ScrollTrigger) {
 
     const overview = document.querySelector(".collection-overview");
     revealOnEntry(overview, "mambo-collections-entry")
-      ?.from(overview, { y: 18 * distance, opacity: 0.74 });
+      ?.from(overview, { y: 18 * distance, opacity: 0.28 });
 
     document.querySelectorAll(".collection").forEach((chapter) => {
       const intro = chapter.querySelector(".collection-intro");
       const lines = intro.querySelectorAll(".type-line");
-      const label = intro.querySelector(".collection-name");
-      const tilt = chapter.id === "food" ? -2 : 2;
-      const description = chapter.querySelector(".collection-copy p");
+      const description = intro.querySelector(".collection-copy p");
       const scene = chapter.querySelector(".scene");
       const image = scene.querySelector("img");
 
       revealOnEntry(intro, `mambo-${chapter.id}-heading`)
         ?.addLabel("heading")
-        .from(label, { x: -14 * distance, duration: 0.48 }, "heading")
-        .from(lines, { y: 20 * distance, opacity: 0.74, stagger: 0.075 }, "heading+=0.08")
-        .from(description, { y: 14 * distance, opacity: 0.86 }, "heading+=0.16");
+        .from(lines, { y: 24 * distance, opacity: 0.25, stagger: 0.075 }, "heading")
+        .from(description, { y: 14 * distance, opacity: 0.42 }, "heading+=0.16");
 
       // Entry supplies the brief stagger while the image position follows the scroll.
       revealOnEntry(scene, `mambo-${chapter.id}-entry`)
@@ -89,7 +86,7 @@ function initializeMotion(gsap, ScrollTrigger) {
         scrollTrigger: {
           id: `mambo-${chapter.id}`,
           trigger: scene,
-          start: "clamp(top 92%)",
+          start: "top 92%",
           end: "bottom 10%",
           scrub,
         },
@@ -99,10 +96,13 @@ function initializeMotion(gsap, ScrollTrigger) {
         .fromTo(image, {
           scale: 1 - 0.10 * distance,
           y: 25 * distance,
-          rotation: tilt * distance,
-        }, { scale: 1, y: 0, rotation: 0, duration: 0.47 }, "approach")
+        }, { scale: 1, y: 0, duration: 0.47 }, "approach")
         .to(image, { scale: 1 - 0.018 * distance, y: -12 * distance, duration: 0.38 }, "depart");
     });
+
+    const servicesTitle = document.getElementById("services-title");
+    revealOnEntry(servicesTitle, "mambo-services-entry")
+      ?.from(servicesTitle, { y: 18 * distance, opacity: 0.32 });
 
     // Text wrapping and expanding services move trigger positions.
     let refreshFrame;
