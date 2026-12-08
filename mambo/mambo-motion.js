@@ -51,24 +51,35 @@ function initializeMotion(gsap, ScrollTrigger) {
       .to(openingLine, { y: -15 * distance, duration: 1 }, "leave")
       .to(closingLine, { y: -8 * distance, duration: 0.85 }, "leave+=0.15");
 
+    function revealOnEntry(trigger, id) {
+      // An anchor or a restored scroll position may put a section on screen at startup.
+      if (trigger.getBoundingClientRect().top < window.innerHeight) return null;
+
+      return gsap.timeline({
+        defaults: { duration: 0.6, ease: "power2.out", immediateRender: false },
+        scrollTrigger: { id, trigger, start: "top 94%", once: true },
+      });
+    }
+
+    const overview = document.querySelector(".collection-overview");
+    revealOnEntry(overview, "mambo-collections-entry")
+      ?.from(overview, { y: 18 * distance, opacity: 0.28 });
+
     document.querySelectorAll(".collection").forEach((chapter) => {
       const intro = chapter.querySelector(".collection-intro");
-      const lines = chapter.querySelectorAll(".type-line");
+      const lines = intro.querySelectorAll(".type-line");
+      const description = intro.querySelector(".collection-copy p");
       const scene = chapter.querySelector(".scene");
       const image = scene.querySelector("img");
 
-      gsap.timeline({
-        defaults: { ease: "none" },
-        scrollTrigger: {
-          trigger: intro,
-          start: "clamp(top 96%)",
-          end: "top 49%",
-          scrub,
-        },
-      })
-        .addLabel("typeset")
-        .fromTo(lines[0], { y: 8 * distance }, { y: 0, duration: 0.82 }, "typeset")
-        .fromTo(lines[1], { y: 18 * distance }, { y: 0, duration: 0.85 }, "typeset+=0.15");
+      revealOnEntry(intro, `mambo-${chapter.id}-heading`)
+        ?.addLabel("heading")
+        .from(lines, { y: 24 * distance, opacity: 0.25, stagger: 0.075 }, "heading")
+        .from(description, { y: 14 * distance, opacity: 0.42 }, "heading+=0.16");
+
+      // Entry supplies the brief stagger while the image position follows the scroll.
+      revealOnEntry(scene, `mambo-${chapter.id}-entry`)
+        ?.from(image, { opacity: 0.24, duration: 0.68 });
 
       gsap.timeline({
         defaults: { ease: "none" },
@@ -88,6 +99,10 @@ function initializeMotion(gsap, ScrollTrigger) {
         }, { scale: 1, y: 0, duration: 0.47 }, "approach")
         .to(image, { scale: 1 - 0.018 * distance, y: -12 * distance, duration: 0.38 }, "depart");
     });
+
+    const servicesTitle = document.getElementById("services-title");
+    revealOnEntry(servicesTitle, "mambo-services-entry")
+      ?.from(servicesTitle, { y: 18 * distance, opacity: 0.32 });
 
     // Text wrapping and expanding services move trigger positions.
     let refreshFrame;

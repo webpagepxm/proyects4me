@@ -9,7 +9,9 @@
 :root {
   --paper: #ffffff;
   --ink: #191818;
-  --quiet: #54514d;
+  --quiet: #515156;
+  --title-weight: 620;
+  --title-spacing: -.044em;
   --blue: #2624d7;
   --rule: #b7b3ab;
   --gutter: clamp(22px, 4.2vw, 80px);
@@ -28,7 +30,7 @@ body { margin: 0; }
 html:has(dialog[open]) { overflow: hidden; }
 h1, h2, h3, p { margin: 0; }
 h1, h2, h3 { text-wrap: balance; }
-.hero h1, .display, .studio p { word-spacing: .035em; }
+.hero h1, .display, .studio p { word-spacing: .015em; }
 p { text-wrap: pretty; }
 a { color: inherit; }
 button, input, select, textarea { font: inherit; }
@@ -106,8 +108,8 @@ button:disabled { cursor: default; }
   min-height: 44px;
   gap: .35em;
   text-decoration: none;
-  font-size: clamp(16px, 1.38vw, 21px);
-  font-weight: 700;
+  font-size: clamp(15px, 1.2vw, 18px);
+  font-weight: 550;
 }
 .header-contact { justify-self: end; }
 .site-header a:hover, .site-header button:hover { color: var(--blue); }
@@ -120,20 +122,21 @@ button:disabled { cursor: default; }
   align-items: end;
 }
 
-.hero-intro { padding-block: clamp(42px, 4.5vw, 74px) clamp(44px, 4.4vw, 74px); }
+.hero-intro { padding-block: clamp(37px, 3.8vw, 68px) clamp(24px, 3vw, 48px); }
 .hero h1 {
-  font-size: clamp(64px, 9.3vw, 148px);
-  line-height: .84;
-  letter-spacing: -.055em;
-  font-weight: 700;
+  font-size: clamp(57px, 7.7vw, 124px);
+  line-height: .95;
+  letter-spacing: var(--title-spacing);
+  font-weight: var(--title-weight);
   text-wrap: initial;
 }
 
 .hero-aside p, .section-heading p {
-  font-size: clamp(20px, 1.88vw, 30px);
-  line-height: 1.11;
-  letter-spacing: -.027em;
-  font-weight: 600;
+  font-size: clamp(18px, 1.57vw, 24px);
+  line-height: 1.37;
+  letter-spacing: -.014em;
+  font-weight: 500;
+  color: var(--quiet);
 }
 .hero-aside p { max-width: 32ch; margin-bottom: 14px; }
 
@@ -149,7 +152,7 @@ button:disabled { cursor: default; }
   border: 0;
   border-bottom: 1px solid currentColor;
   text-decoration: none;
-  font-size: clamp(16px, 1.5vw, 23px);
+  font-size: clamp(16px, 1.3vw, 20px);
   font-weight: 600;
 }
 
@@ -175,10 +178,10 @@ button:disabled { cursor: default; }
 .section-heading { margin-bottom: clamp(26px, 3vw, 44px); }
 .section-heading p { max-width: 30ch; justify-self: end; }
 .display {
-  font-size: clamp(48px, 7.5vw, 118px);
-  line-height: .91;
-  letter-spacing: -.06em;
-  font-weight: 700;
+  font-size: clamp(45px, 6.4vw, 100px);
+  line-height: .98;
+  letter-spacing: var(--title-spacing);
+  font-weight: var(--title-weight);
 }
 
 .coffee-art {
@@ -231,7 +234,7 @@ button:disabled { cursor: default; }
   margin-top: var(--section-gap);
 }
 .services { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
-.services .display { font-size: clamp(46px, 7.5vw, 105px); }
+.services .display { font-size: clamp(43px, 5.7vw, 88px); }
 .service-list { border-top: 1px solid var(--ink); }
 .service-list details { border-bottom: 1px solid var(--ink); }
 .service-list summary {
@@ -242,10 +245,10 @@ button:disabled { cursor: default; }
   min-height: 62px;
   padding-block: clamp(16px, 2.05vw, 33px);
   list-style: none;
-  font-size: clamp(21px, 3.15vw, 42px);
-  font-weight: 700;
-  line-height: 1.08;
-  letter-spacing: -.045em;
+  font-size: clamp(20px, 2.35vw, 34px);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -.028em;
   cursor: pointer;
 }
 .service-list summary::-webkit-details-marker { display: none; }
@@ -269,9 +272,9 @@ button:disabled { cursor: default; }
 .studio p {
   max-width: 18ch;
   font-size: clamp(44px, 8.7vw, 114px);
-  font-weight: 700;
-  line-height: .95;
-  letter-spacing: -.058em;
+  font-weight: var(--title-weight);
+  line-height: 1.02;
+  letter-spacing: var(--title-spacing);
 }
 
 .contact {
@@ -280,7 +283,7 @@ button:disabled { cursor: default; }
   background: var(--blue);
   color: var(--paper);
 }
-.contact .display { font-size: clamp(55px, 11.4vw, 158px); }
+.contact .display { font-size: clamp(52px, 8.7vw, 132px); }
 .contact :focus-visible { outline-color: var(--paper); }
 .outline-button, .solid-button {
   display: inline-flex;
@@ -430,7 +433,7 @@ dialog::backdrop { background: #17172ea8; }
   .hero-intro, .section-heading, .services, .studio { grid-template-columns: 1fr; }
   .hero-intro { gap: 24px; }
   .header-inner > :is(.wordmark, .header-contact, .menu-toggle) { min-height: calc(var(--header-height) - 1px); }
-  .hero h1 { font-size: clamp(47px, 11.1vw, 82px); line-height: .91; }
+  .hero h1 { font-size: clamp(43px, 10.7vw, 78px); }
   .hero-aside p { margin-bottom: 5px; }
   .hero-art { aspect-ratio: 1.25; }
   .hero-art img { object-position: 50% 57%; }
@@ -452,18 +455,18 @@ dialog::backdrop { background: #17172ea8; }
 
 @media (max-width: 350px) {
   :root { --gutter: 16px; }
-  .hero h1 { font-size: 43px; }
+  .hero h1 { font-size: 40px; }
   .enhanced .header-inner { column-gap: 12px; }
 }
 
 /* Editorial collections: one distinct product scene per chapter. */
-.collection-overview{font-size:clamp(21px,2.4vw,34px);font-weight:600;letter-spacing:-.025em;border-bottom:1px solid var(--rule);padding-bottom:16px}
+.collection-overview{font-size:clamp(24px,2.7vw,38px);font-weight:var(--title-weight);letter-spacing:-.034em;border-bottom:1px solid var(--rule);padding-bottom:16px}
 .collection{margin-top:clamp(72px,10vw,148px);scroll-margin-top:16px}
-.collection:first-of-type{margin-top:clamp(32px,5vw,70px)}
-.collection-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,32%);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(26px,4vw,60px)}
-.collection-name{font-size:clamp(17px,1.5vw,22px);font-weight:600;margin-bottom:16px;letter-spacing:-.015em;color:var(--quiet)}
-.collection-intro h3{font-size:clamp(50px,6.2vw,98px);line-height:.94;letter-spacing:-.052em;text-wrap:initial}
-.collection-copy p{font-size:clamp(19px,1.85vw,28px);line-height:1.23;letter-spacing:-.022em;max-width:34ch}
+.collection:first-of-type{margin-top:clamp(29px,3.8vw,56px)}
+.collection-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,32%);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(22px,3vw,45px)}
+.collection-name{font-size:clamp(15px,1.23vw,18px);font-weight:600;margin-bottom:13px;letter-spacing:-.01em;color:var(--quiet)}
+.collection-intro h3{font-size:clamp(45px,5.35vw,86px);font-weight:var(--title-weight);line-height:1;letter-spacing:var(--title-spacing);text-wrap:initial}
+.collection-copy p{font-size:clamp(17px,1.5vw,23px);line-height:1.43;letter-spacing:-.01em;max-width:33ch;color:var(--quiet)}
 .collection-copy .text-link{margin-top:16px}
 .food .coffee-art{aspect-ratio:1.85}
 .food .coffee-art img{object-position:50% 65%}
@@ -484,13 +487,12 @@ dialog::backdrop { background: #17172ea8; }
 .wedding-demo-body{background:#f9f5e9;color:#453a32}
 .wedding-demo-body h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.1;letter-spacing:-.035em;margin-top:12px}
 .wedding-demo-message{margin-top:20px}
-.studio p{max-width:21ch;font-size:clamp(42px,6.5vw,96px);line-height:1}
-@media(max-width:760px){.collection-intro{grid-template-columns:1fr;gap:18px}.collection-intro h3{font-size:clamp(42px,9.4vw,70px)}.collection-name{margin-bottom:9px}.collection-copy p{max-width:42ch}.collection-copy .text-link{margin-top:8px}.food .coffee-art{aspect-ratio:1.2}.food .coffee-art img{object-position:right center}.collection-caption{align-items:flex-start}.food-caption{flex-direction:column;gap:3px}.wedding-art{grid-template-columns:1fr;min-height:0;padding:32px 22px 42px;gap:30px}.wedding-editorial{font-size:clamp(38px,8vw,55px);flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px;justify-self:center;justify-content:center;text-align:center}.wedding-amp{font-size:1.2em}.invitation{min-height:420px;width:min(100%,320px)}.invitation-names{font-size:56px}.studio p{font-size:clamp(38px,9vw,66px)}}
-@media(max-width:350px){.collection-intro h3{font-size:42px}.wedding-art{padding-inline:16px}.invitation{padding:20px 14px}.collection-caption{flex-wrap:wrap;gap:5px}}
+.studio p{max-width:21ch;font-size:clamp(40px,5.55vw,86px);line-height:1.04}
+@media(max-width:760px){.collection-intro{grid-template-columns:1fr;gap:18px}.collection-intro h3{font-size:clamp(38px,9vw,65px)}.collection-name{margin-bottom:9px}.collection-copy p{max-width:42ch}.collection-copy .text-link{margin-top:8px}.food .coffee-art{aspect-ratio:1.2}.food .coffee-art img{object-position:right center}.collection-caption{align-items:flex-start}.food-caption{flex-direction:column;gap:3px}.wedding-art{grid-template-columns:1fr;min-height:0;padding:32px 22px 42px;gap:30px}.wedding-editorial{font-size:clamp(38px,8vw,55px);flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px;justify-self:center;justify-content:center;text-align:center}.wedding-amp{font-size:1.2em}.invitation{min-height:420px;width:min(100%,320px)}.invitation-names{font-size:56px}.studio p{font-size:clamp(38px,9vw,66px)}}
+@media(max-width:350px){.collection-intro h3{font-size:36px}.wedding-art{padding-inline:16px}.invitation{padding:20px 14px}.collection-caption{flex-wrap:wrap;gap:5px}}
 
 /* Campaign imagery: generated editorial product photography. */
-.hero-intro{padding-bottom:clamp(28px,4vw,64px)}
-.work.collections{margin-top:clamp(12px,2.5vw,42px)}
+.work.collections{margin-top:clamp(12px,1.65vw,28px)}
 .food-campaign{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(12px,2vw,32px);align-items:start}
 .food-campaign figure{margin:0;min-width:0}
 .food-campaign .case-art{aspect-ratio:4/3;background:#ece5da}
