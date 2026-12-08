@@ -70,7 +70,7 @@ function initializeMotion(gsap, ScrollTrigger) {
       const lines = intro.querySelectorAll(".type-line");
       const label = intro.querySelector(".collection-name");
       const tilt = chapter.id === "food" ? -2 : 2;
-      const description = intro.querySelector(".collection-copy p");
+      const description = chapter.querySelector(".collection-copy p");
       const scene = chapter.querySelector(".scene");
       const image = scene.querySelector("img");
 
@@ -103,10 +103,6 @@ function initializeMotion(gsap, ScrollTrigger) {
         }, { scale: 1, y: 0, rotation: 0, duration: 0.47 }, "approach")
         .to(image, { scale: 1 - 0.018 * distance, y: -12 * distance, duration: 0.38 }, "depart");
     });
-
-    const servicesTitle = document.getElementById("services-title");
-    revealOnEntry(servicesTitle, "mambo-services-entry")
-      ?.from(servicesTitle, { y: 18 * distance, opacity: 0.74 });
 
     // Text wrapping and expanding services move trigger positions.
     let refreshFrame;

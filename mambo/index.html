@@ -16,9 +16,9 @@
   <meta property="og:image" content="https://webpagepxm.github.io/proyects4me/mambo/assets/business-campaign.png">
   <meta property="og:image:alt" content="Una tarjeta digital profesional de MAMBO en un teléfono.">
   <link rel="preload" href="assets/familjen-grotesk-variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="mambo.css?v=ritmo5">
+  <link rel="stylesheet" href="mambo.css?v=catalogo6">
   <script src="mambo.js?v=editorial4" defer></script>
-  <script src="mambo-motion.js?v=ritmo5" type="module"></script>
+  <script src="mambo-motion.js?v=catalogo6" type="module"></script>
 </head>
 <body id="inicio">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -65,57 +65,67 @@
     </section>
 
     <section class="work shell collections" id="work" aria-labelledby="work-title">
-      <h2 class="collection-overview" id="work-title">Colecciones</h2>
+      <h2 class="collection-overview" id="work-title"><span id="services">Colecciones</span></h2>
       <article class="collection business" id="business" aria-labelledby="business-title">
-        <div class="collection-intro">
-          <div><p class="collection-name" lang="en">Business</p><h3 id="business-title"><span class="type-line">Tu negocio,</span> <span class="type-line">en un enlace.</span></h3></div>
-          <div class="collection-copy"><p>Tu contacto y tus servicios, siempre a la mano.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="business" aria-haspopup="dialog">Solicitud de tarjeta <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div>
-        </div>
+        <header class="collection-intro">
+          <p class="collection-name" lang="en">Business</p><h3 id="business-title"><span class="type-line">Tu negocio,</span> <span class="type-line">en un enlace.</span></h3>
+        </header>
         <div class="case-art scene">
           <img src="assets/business-campaign.webp" srcset="assets/business-campaign-800.webp 800w, assets/business-campaign.webp 1672w" sizes="(max-width: 760px) 94vw, (min-width: 1703px) 1560px, 92vw" width="1672" height="941" fetchpriority="high" decoding="async" alt="Tarjetas profesionales esmeralda y un teléfono con un perfil digital de muestra.">
+        </div>
+        <div class="collection-copy">
+          <p>Comparte tus datos, servicios y redes con una tarjeta digital.</p>
+          <div class="product-actions">
+            <button class="product-button" type="button" data-dialog="contact-dialog" data-service="business" aria-haspopup="dialog">Solicitud de tarjeta <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+          </div>
+          <details class="product-details">
+            <summary>Opciones para tu tarjeta <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+            <p>Tarjeta de contacto o micrositio con servicios y ubicación.</p>
+          </details>
         </div>
       </article>
 
       <article class="collection food" id="food" aria-labelledby="food-title">
-        <div class="collection-intro">
-          <div><p class="collection-name" lang="en">Food</p><h3 id="food-title"><span class="type-line">Buen provecho.</span></h3></div>
-          <div class="collection-copy"><p>Menú digital y recompensas para quien vuelve.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="food" aria-haspopup="dialog">Solicitud para restaurante <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div>
-        </div>
+        <header class="collection-intro">
+          <p class="collection-name" lang="en">Food</p><h3 id="food-title"><span class="type-line">Buen provecho.</span></h3>
+        </header>
         <div class="case-art scene">
           <img src="assets/food-mockup-v10.webp" width="1430" height="1100" loading="lazy" decoding="async" alt="Teléfono en primer plano con una tarjeta digital de fidelización, contador de bebidas y recompensas, acompañado de dos vasos de café.">
         </div>
-        <div class="collection-caption food-caption"><button class="text-link" type="button" data-dialog="demo" aria-haspopup="dialog">Probar la tarjeta de lealtad <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div>
+        <div class="collection-copy">
+          <p>Menú digital y recompensas para quien vuelve.</p>
+          <div class="product-actions">
+            <button class="product-button" type="button" data-dialog="demo" aria-haspopup="dialog">Probar la tarjeta de lealtad <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+            <button class="text-link" type="button" data-dialog="contact-dialog" data-service="food" aria-haspopup="dialog">Solicitud para restaurante <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+          </div>
+          <details class="product-details">
+            <summary>¿Ya tienes reservaciones? <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+            <p>Podemos enlazar el sistema de reservaciones que ya usas.</p>
+          </details>
+        </div>
       </article>
 
       <article class="collection weddings" id="weddings" aria-labelledby="weddings-title">
-        <div class="collection-intro">
-          <div><p class="collection-name" lang="en">Weddings</p><h3 id="weddings-title"><span class="type-line">Nos casamos.</span></h3></div>
-          <div class="collection-copy"><p>La fecha, el mapa y las confirmaciones en un solo enlace.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="weddings" aria-haspopup="dialog">Solicitud de invitación <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div>
-        </div>
+        <header class="collection-intro">
+          <p class="collection-name" lang="en">Weddings</p><h3 id="weddings-title"><span class="type-line">Nos casamos.</span></h3>
+        </header>
         <div class="case-art scene">
           <img src="assets/weddings-luxury-v3.webp" srcset="assets/weddings-luxury-v3-800.webp 800w, assets/weddings-luxury-v3.webp 1448w" sizes="(max-width: 760px) 94vw, (min-width: 1703px) 1560px, 92vw" width="1448" height="1086" loading="lazy" decoding="async" alt="Dos teléfonos presentan una invitación de boda en tonos marfil y verde salvia, con un sobre digital sellado.">
         </div>
-        <div class="collection-caption food-caption"><button class="text-link" type="button" data-dialog="wedding-demo" aria-haspopup="dialog">Probar una invitación <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div>
+        <div class="collection-copy">
+          <p>La fecha, el mapa y las confirmaciones en un solo enlace.</p>
+          <div class="product-actions">
+            <button class="product-button" type="button" data-dialog="wedding-demo" aria-haspopup="dialog">Probar una invitación <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+            <button class="text-link" type="button" data-dialog="contact-dialog" data-service="weddings" aria-haspopup="dialog">Solicitud de invitación <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+          </div>
+          <details class="product-details">
+            <summary>Personaliza tu invitación <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+            <p>Elijan el programa y los datos que quieren pedir al confirmar.</p>
+          </details>
+        </div>
       </article>
     </section>
 
-    <section class="services shell" id="services" aria-labelledby="services-title">
-      <h2 id="services-title" class="display">A tu medida</h2>
-      <div class="service-list">
-        <details name="services">
-          <summary>Tarjetas y micrositios <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>Tarjeta de contacto o micrositio con servicios y ubicación.</p>
-        </details>
-        <details name="services">
-          <summary>Restaurantes y cafeterías <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>Podemos enlazar el sistema de reservaciones que ya usas.</p>
-        </details>
-        <details name="services">
-          <summary>Bodas <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>Elijan el programa y los datos que quieren pedir al confirmar.</p>
-        </details>
-      </div>
-    </section>
 
     <section class="studio shell" id="about" aria-labelledby="studio-title">
       <h2 id="studio-title">El estudio</h2>

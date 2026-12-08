@@ -572,3 +572,97 @@ dialog::backdrop { background: #17172ea8; }
 
 .collection .text-link:hover { color: var(--ink); }
 .collection .collection-caption { justify-content: flex-end; }
+
+/* Each collection is a single product story, with its actions beside the text. */
+.collections .collection {
+  display: grid;
+  grid-template-areas: "heading" "media" "actions";
+  gap: 16px;
+  align-items: center;
+  padding-block: clamp(26px, 4vw, 56px);
+  margin-top: 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.collections .collection-intro {
+  grid-area: heading;
+  display: block;
+  align-self: end;
+  margin: 0;
+}
+
+.collections .collection-name { margin-bottom: 9px; }
+.collections .collection-intro h3 { font-size: clamp(38px, 5vw, 76px); }
+.collections .scene {
+  grid-area: media;
+  height: clamp(235px, 75vw, 370px);
+  margin-inline: 0;
+}
+
+.collections .collection-copy {
+  grid-area: actions;
+  align-self: start;
+}
+
+.product-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 18px;
+}
+
+.product-actions .text-link { margin: 0; border-bottom: 0; }
+
+.product-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55em;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--collection-accent);
+  border-radius: 5px;
+  background: var(--collection-accent);
+  color: var(--paper);
+  font-weight: 600;
+}
+
+.product-button:hover { background: var(--ink); border-color: var(--ink); }
+.collection :focus-visible { outline-color: var(--collection-accent); }
+
+.product-details { margin-top: 14px; }
+.product-details summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--quiet);
+  list-style: none;
+}
+
+.product-details summary::-webkit-details-marker { display: none; }
+.product-details[open] summary .icon { transform: rotate(45deg); }
+.product-details p { font-size: 16px; }
+
+@media (min-width: 768px) {
+  .collections .collection {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr);
+    grid-template-areas: "heading media" "actions media";
+    grid-template-rows: 1fr 1fr;
+    column-gap: clamp(30px, 5vw, 82px);
+  }
+
+  .collections .food {
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    grid-template-areas: "media heading" "media actions";
+  }
+
+  .collections .scene { height: clamp(390px, 38vw, 560px); }
+}
+
+@media (max-width: 767px) {
+  .collections .collection-copy p { max-width: 34ch; }
+  .collections .scene { max-height: 48svh; }
+}
