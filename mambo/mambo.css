@@ -509,7 +509,7 @@ dialog::backdrop { background: #17172ea8; }
 .work.collections{margin-top:clamp(12px,2.5vw,42px)}
 .business .presence-art,.weddings .wedding-photo{aspect-ratio:4/3;max-height: min(82vw,900px)}
 .business .presence-art{background:#e6e7e9}
-.wedding-photo{background:#ded6c2}
+.wedding-photo{background:transparent}
 .business .presence-art img,.wedding-photo img{object-fit:contain;object-position:center}
 .food-campaign{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(12px,2vw,32px);align-items:start}
 .food-campaign figure{margin:0;min-width:0}
