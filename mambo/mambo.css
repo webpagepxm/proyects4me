@@ -503,3 +503,19 @@ dialog::backdrop { background: #17172ea8; }
 @keyframes invitation-travel{from{transform:translateY(24px)}to{transform:translateY(0)}}
 @media(max-width:760px){.collection-intro{grid-template-columns:1fr;gap:18px}.collection-intro h3{font-size:clamp(45px,10.7vw,80px)}.collection-name{margin-bottom:9px}.collection-copy p{max-width:42ch}.collection-copy .text-link{margin-top:8px}.business .presence-art,.food .coffee-art{aspect-ratio:1.2}.food .coffee-art img{object-position:right center}.collection-caption{align-items:flex-start}.food-caption{flex-direction:column;gap:3px}.wedding-art{grid-template-columns:1fr;min-height:0;padding:32px 22px 42px;gap:30px}.wedding-editorial{font-size:clamp(38px,8vw,55px);flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px;justify-self:center;justify-content:center;text-align:center}.wedding-amp{font-size:1.2em}.invitation{min-height:420px;width:min(100%,320px)}.invitation-names{font-size:56px}.studio p{font-size:clamp(38px,9vw,66px)}}
 @media(max-width:350px){.collection-intro h3{font-size:42px}.wedding-art{padding-inline:16px}.invitation{padding:20px 14px}.collection-caption{flex-wrap:wrap;gap:5px}}
+
+/* Campaign imagery: generated editorial product photography. */
+.hero-intro{padding-bottom:clamp(28px,4vw,64px)}
+.work.collections{margin-top:clamp(12px,2.5vw,42px)}
+.business .presence-art,.weddings .wedding-photo{aspect-ratio:4/3;max-height: min(82vw,900px)}
+.business .presence-art{background:#e6e7e9}
+.wedding-photo{background:#ded6c2}
+.business .presence-art img,.wedding-photo img{object-fit:contain;object-position:center}
+.food-campaign{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(12px,2vw,32px);align-items:start}
+.food-campaign figure{margin:0;min-width:0}
+.food-campaign .case-art{aspect-ratio:4/3;background:#ece5da}
+.food-campaign .case-art img{object-fit:cover;object-position:center}
+.food-campaign .loyalty-art{background:#123e92}
+.food-campaign .loyalty-art img{object-fit:contain}
+.food-campaign figcaption{padding-top:10px;font-size:clamp(15px,1.45vw,21px);font-weight:600}
+@media(max-width:760px){.work.collections{margin-top:18px}.business .presence-art,.weddings .wedding-photo{aspect-ratio:4/3;max-height:none}.food-campaign{grid-template-columns:1fr;gap:24px}.food-campaign .loyalty-art{aspect-ratio:1}.collection-caption{flex-wrap:wrap}}
