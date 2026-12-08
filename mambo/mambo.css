@@ -524,3 +524,8 @@ dialog::backdrop { background: #17172ea8; }
 /* Transparent product render: seamlessly integrated into the editorial page. */
 .business .presence-art{aspect-ratio:1672/941;max-height:none;background:transparent}
 .business .presence-art img{object-fit:contain;object-position:center;animation:none}
+
+/* Single transparent product image for Food. */
+.food .food-product{aspect-ratio:4/3;max-height:min(82vw,900px);background:transparent}
+.food .food-product img{width:100%;height:100%;object-fit:contain;object-position:center;animation:none}
+@media(max-width:760px){.food .food-product{aspect-ratio:1;max-height:none}}
