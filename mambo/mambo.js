@@ -22,7 +22,7 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && !document.querySelector("dialog[open]") && menu.getAttribute("aria-expanded") === "true") {
+  if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
     closeMenu({ restoreFocus: true });
   }
 });
@@ -34,10 +34,8 @@ document.querySelectorAll("[data-dialog]").forEach((trigger) => {
   trigger.addEventListener("click", () => {
     if (trigger.dataset.service) {
       const select = document.getElementById("service");
-      if (select.value !== trigger.dataset.service) {
-        select.value = trigger.dataset.service;
-        select.dispatchEvent(new Event("input", { bubbles: true }));
-      }
+      select.value = trigger.dataset.service;
+      select.dispatchEvent(new Event("input", { bubbles: true }));
     }
     dialog.showModal();
   });
@@ -54,7 +52,7 @@ let visits = startingVisits;
 function showVisits() {
   const remaining = visitGoal - visits;
   const rewardMessage = [
-    "Recompensa desbloqueada en la demo.",
+    "¡Tu próximo café va por nuestra cuenta!",
     "Te falta una visita para un café.",
     "Te faltan dos para un café.",
   ][remaining];
@@ -97,9 +95,9 @@ brief.addEventListener("submit", (event) => {
     return;
   }
 
-  result.value = `Hola, MAMBO. Soy ${name}. Me interesa ${brief.elements.service.selectedOptions[0].text.toLowerCase()}.\n\n${idea}`;
+  result.value = `Hola, MAMBO. Soy ${name}. Me interesa ${data.get("service").toLowerCase()}.\n\n${idea}`;
   messageResult.hidden = false;
-  status.textContent = "Tu mensaje está listo para copiar.";
+  status.textContent = "Mensaje preparado para copiar.";
   result.focus();
 });
 
@@ -116,7 +114,7 @@ copy.addEventListener("click", async () => {
   } catch {
     result.focus();
     result.select();
-    status.textContent = "El mensaje está seleccionado. Cópialo con el menú o el teclado.";
+    status.textContent = "Seleccionamos el mensaje para que puedas copiarlo.";
   }
 });
 
@@ -125,6 +123,6 @@ weddingRsvp.addEventListener("submit", (event) => {
   event.preventDefault();
   const response = document.getElementById("guest-response").value;
   document.getElementById("wedding-status").textContent = response === "yes"
-    ? "Así se vería una confirmación de asistencia. Tu respuesta se queda en la demo."
-    : "Así se vería una respuesta de que no podrás asistir. Tu respuesta se queda en la demo.";
+    ? "¡Gracias! Así se vería una confirmación. Es una simulación; no se envió ningún dato."
+    : "Respuesta registrada solo en esta demostración. No se envió ningún dato.";
 });
