@@ -519,3 +519,8 @@ dialog::backdrop { background: #17172ea8; }
 .food-campaign .loyalty-art img{object-fit:contain}
 .food-campaign figcaption{padding-top:10px;font-size:clamp(15px,1.45vw,21px);font-weight:600}
 @media(max-width:760px){.work.collections{margin-top:18px}.business .presence-art,.weddings .wedding-photo{aspect-ratio:4/3;max-height:none}.food-campaign{grid-template-columns:1fr;gap:24px}.food-campaign .loyalty-art{aspect-ratio:1}.collection-caption{flex-wrap:wrap}}
+
+
+/* Transparent product render: seamlessly integrated into the editorial page. */
+.business .presence-art{aspect-ratio:1672/941;max-height:none;background:transparent}
+.business .presence-art img{object-fit:contain;object-position:center;animation:none}
