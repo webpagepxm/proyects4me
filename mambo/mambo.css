@@ -396,23 +396,9 @@ dialog::backdrop { background: #17172ea8; }
 .feedback:not(:empty) { margin-top: 12px; }
 
 @media (prefers-reduced-motion: no-preference) {
-  html { scroll-behavior: smooth; }
   dialog[open] { animation: dialog-in .35s var(--ease) both; }
-
-  @supports (animation-timeline: view()) {
-    @media (min-width: 761px) {
-      .hero-art { view-timeline-name: --hero-art; }
-      .hero-art img {
-        animation: hero-travel linear both;
-        animation-timeline: --hero-art;
-        animation-range: cover 0% cover 100%;
-        transform-origin: 50% 58%;
-      }
-    }
-  }
 }
 
-@keyframes hero-travel { from { scale: 1.06; } to { scale: 1; } }
 @keyframes dialog-in { from { opacity: 0; transform: translateY(10px); } }
 @media (prefers-reduced-motion: reduce) {
   .icon { transition: none; }
@@ -430,9 +416,12 @@ dialog::backdrop { background: #17172ea8; }
   .enhanced .header-inner { grid-template-columns: 1fr auto auto; column-gap: 20px; }
   .enhanced .navigation {
     display: none;
-    grid-column: 1 / -1;
-    grid-row: 2;
-    padding-bottom: 12px;
+    position: absolute;
+    inset: calc(100% + 1px) calc(-1 * var(--gutter)) auto;
+    padding: 8px var(--gutter) 14px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    box-shadow: 0 12px 24px #1918180d;
   }
   .enhanced .menu-toggle[aria-expanded="true"] + .navigation { display: grid; gap: 2px; }
   .enhanced .menu-toggle[aria-expanded="true"] .icon { transform: rotate(45deg); }
@@ -476,8 +465,6 @@ dialog::backdrop { background: #17172ea8; }
 .collection-intro h3{font-size:clamp(52px,8vw,126px);line-height:.94;letter-spacing:-.052em;text-wrap:initial}
 .collection-copy p{font-size:clamp(19px,1.85vw,28px);line-height:1.23;letter-spacing:-.022em;max-width:34ch}
 .collection-copy .text-link{margin-top:16px}
-.business .presence-art{aspect-ratio:1.85;background:#d5e5ae}
-.business .presence-art img{object-position:50% 50%}
 .food .coffee-art{aspect-ratio:1.85}
 .food .coffee-art img{object-position:50% 65%}
 .collection-caption{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:clamp(14px,1.1vw,17px);line-height:1.4;color:var(--quiet)}
@@ -498,19 +485,12 @@ dialog::backdrop { background: #17172ea8; }
 .wedding-demo-body h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.1;letter-spacing:-.035em;margin-top:12px}
 .wedding-demo-message{margin-top:20px}
 .studio p{max-width:21ch;font-size:clamp(42px,6.5vw,96px);line-height:1}
-@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){@media(min-width:761px){.collection .case-art img{animation:collection-travel linear both;animation-timeline:view();animation-range:entry 0% exit 100%}.invitation{animation:invitation-travel linear both;animation-timeline:view();animation-range:entry 0% cover 45%}}}}
-@keyframes collection-travel{from{scale:1.045}to{scale:1}}
-@keyframes invitation-travel{from{transform:translateY(24px)}to{transform:translateY(0)}}
-@media(max-width:760px){.collection-intro{grid-template-columns:1fr;gap:18px}.collection-intro h3{font-size:clamp(45px,10.7vw,80px)}.collection-name{margin-bottom:9px}.collection-copy p{max-width:42ch}.collection-copy .text-link{margin-top:8px}.business .presence-art,.food .coffee-art{aspect-ratio:1.2}.food .coffee-art img{object-position:right center}.collection-caption{align-items:flex-start}.food-caption{flex-direction:column;gap:3px}.wedding-art{grid-template-columns:1fr;min-height:0;padding:32px 22px 42px;gap:30px}.wedding-editorial{font-size:clamp(38px,8vw,55px);flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px;justify-self:center;justify-content:center;text-align:center}.wedding-amp{font-size:1.2em}.invitation{min-height:420px;width:min(100%,320px)}.invitation-names{font-size:56px}.studio p{font-size:clamp(38px,9vw,66px)}}
+@media(max-width:760px){.collection-intro{grid-template-columns:1fr;gap:18px}.collection-intro h3{font-size:clamp(45px,10.7vw,80px)}.collection-name{margin-bottom:9px}.collection-copy p{max-width:42ch}.collection-copy .text-link{margin-top:8px}.food .coffee-art{aspect-ratio:1.2}.food .coffee-art img{object-position:right center}.collection-caption{align-items:flex-start}.food-caption{flex-direction:column;gap:3px}.wedding-art{grid-template-columns:1fr;min-height:0;padding:32px 22px 42px;gap:30px}.wedding-editorial{font-size:clamp(38px,8vw,55px);flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px;justify-self:center;justify-content:center;text-align:center}.wedding-amp{font-size:1.2em}.invitation{min-height:420px;width:min(100%,320px)}.invitation-names{font-size:56px}.studio p{font-size:clamp(38px,9vw,66px)}}
 @media(max-width:350px){.collection-intro h3{font-size:42px}.wedding-art{padding-inline:16px}.invitation{padding:20px 14px}.collection-caption{flex-wrap:wrap;gap:5px}}
 
 /* Campaign imagery: generated editorial product photography. */
 .hero-intro{padding-bottom:clamp(28px,4vw,64px)}
 .work.collections{margin-top:clamp(12px,2.5vw,42px)}
-.business .presence-art,.weddings .wedding-photo{aspect-ratio:4/3;max-height: min(82vw,900px)}
-.business .presence-art{background:#e6e7e9}
-.wedding-photo{background:transparent}
-.business .presence-art img,.wedding-photo img{object-fit:contain;object-position:center}
 .food-campaign{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(12px,2vw,32px);align-items:start}
 .food-campaign figure{margin:0;min-width:0}
 .food-campaign .case-art{aspect-ratio:4/3;background:#ece5da}
@@ -518,14 +498,34 @@ dialog::backdrop { background: #17172ea8; }
 .food-campaign .loyalty-art{background:#123e92}
 .food-campaign .loyalty-art img{object-fit:contain}
 .food-campaign figcaption{padding-top:10px;font-size:clamp(15px,1.45vw,21px);font-weight:600}
-@media(max-width:760px){.work.collections{margin-top:18px}.business .presence-art,.weddings .wedding-photo{aspect-ratio:4/3;max-height:none}.food-campaign{grid-template-columns:1fr;gap:24px}.food-campaign .loyalty-art{aspect-ratio:1}.collection-caption{flex-wrap:wrap}}
+@media(max-width:760px){.work.collections{margin-top:18px}.food-campaign{grid-template-columns:1fr;gap:24px}.food-campaign .loyalty-art{aspect-ratio:1}.collection-caption{flex-wrap:wrap}}
 
 
-/* Transparent product render: seamlessly integrated into the editorial page. */
-.business .presence-art{aspect-ratio:1672/941;max-height:none;background:transparent}
-.business .presence-art img{object-fit:contain;object-position:center;animation:none}
+/* The stage stays in the document flow while its two visual layers move. */
+.type-line { display: block; }
 
-/* Single transparent product image for Food. */
-.food .food-product{aspect-ratio:4/3;max-height:min(82vw,900px);background:transparent}
-.food .food-product img{width:100%;height:100%;object-fit:contain;object-position:center;animation:none}
-@media(max-width:760px){.food .food-product{aspect-ratio:1;max-height:none}}
+.scene {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: clamp(220px, 65vw, 760px);
+  max-height: 73svh;
+}
+
+.scene-matte {
+  position: absolute;
+  inset: 0;
+  background: var(--scene-color);
+}
+
+.business { --scene-color: #e1ebe4; }
+.food { --scene-color: #f4e3ea; }
+.weddings { --scene-color: #eae5d9; }
+
+.scene img {
+  position: absolute;
+  inset: 6%;
+  width: 88%;
+  height: 88%;
+  object-fit: contain;
+}

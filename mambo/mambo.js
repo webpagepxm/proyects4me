@@ -15,7 +15,7 @@ menu.addEventListener("click", () => {
   menu.setAttribute("aria-expanded", String(!expanded));
 });
 
-document.querySelectorAll(".header-inner a").forEach((link) => {
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener("click", () => {
     closeMenu({ restoreFocus: mobile.matches && navigation.contains(link) });
   });
