@@ -166,7 +166,7 @@ dialog{width:min(540px,calc(100% - 26px));max-height:calc(100% - 26px);padding:0
 .demo-start:focus-visible{outline:2px solid #6338e8;outline-offset:3px}
 @media(max-width:760px){
  .hero-with-demo{gap:24px}
- .hero-with-demo .hero-demo{width:min(calc(100vw - 24px),420px);max-width:none;justify-self:center}
+ .hero-with-demo .hero-demo{width:min(78vw,310px,100%);max-width:none;justify-self:center}
  .demo-device{--bezel:7px;--top:34px;--bottom:21px;border-radius:43px}
  .demo-device-top{border-radius:35px 35px 0 0}
  .demo-device-bottom{border-radius:0 0 35px 35px}
@@ -174,7 +174,7 @@ dialog{width:min(540px,calc(100% - 26px));max-height:calc(100% - 26px);padding:0
  .hero-demo figcaption{margin-top:8px}
 }
 @media(max-width:350px){
- .hero-with-demo .hero-demo{width:calc(100vw - 20px)}
+ .hero-with-demo .hero-demo{width:min(82vw,280px,100%)}
  .demo-device{--bezel:6px;--top:30px;--bottom:18px;border-radius:37px}
  .demo-device-top{border-radius:30px 30px 0 0}
  .demo-device-bottom{border-radius:0 0 30px 30px}
@@ -184,7 +184,7 @@ dialog{width:min(540px,calc(100% - 26px));max-height:calc(100% - 26px);padding:0
 .demo-preview{z-index:10;background:rgba(20,15,19,.23);place-items:start center;padding-top:clamp(140px,42%,280px)}
 .demo-start{color:#181619;text-decoration:none;box-shadow:0 5px 24px #0003;font-weight:700}
 .demo-start:hover{color:#181619;text-decoration:none}
-@media(max-width:760px){.demo-preview{padding-top:clamp(130px,52%,220px)}}
+@media(max-width:760px){.demo-preview{place-items:center;padding-top:0}.demo-start{font-size:14px;min-height:46px;padding-inline:18px}}
 </style>
 </head>
 <body id="inicio">
