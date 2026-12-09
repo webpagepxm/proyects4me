@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="description" content="MAMBO Cards: tarjetas digitales, menús, fidelización e invitaciones. Todo desde tu celular.">
+<title>MAMBO Cards — Tu mundo. En un enlace.</title>
+<style>
+@font-face{font-family:Familjen;src:url('assets/familjen-grotesk-variable.ttf') format('truetype');font-weight:400 700;font-style:normal;font-display:swap}
+:root{--paper:#fff;--ink:#191818;--quiet:#515156;--accent:#6338E8;--accent-hover:#4D25C7;--lavender:#BCA6FA;--rule:#d1cfcc;--gutter:clamp(22px,4.2vw,80px);--header:68px;--ease:cubic-bezier(.22,1,.36,1);font-family:Familjen,'Arial',sans-serif;color:var(--ink);background:#fff;scroll-padding-top:calc(var(--header) + 20px);font-synthesis:none}
+*,*::before,*::after{box-sizing:border-box}body{margin:0}h1,h2,h3,p{margin:0}a{color:inherit}button,input,select,textarea{font:inherit}button,summary{cursor:pointer}button{color:inherit}button:disabled{cursor:default}[hidden]{display:none!important}html:has(dialog[open]){overflow:hidden}a,button,summary{touch-action:manipulation}:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.shell{width:min(100% - 2 * var(--gutter),1560px);margin-inline:auto}.symbols{position:absolute;width:0;height:0;overflow:hidden}.icon{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .32s var(--ease)}.skip-link{position:fixed;top:10px;left:10px;padding:10px 16px;background:#fff;z-index:10;transform:translateY(-150%)}.skip-link:focus{transform:none}
+.site-header{position:sticky;top:0;z-index:5;background:#fff;padding-top:env(safe-area-inset-top)}.header-inner{display:grid;grid-template-columns:1fr auto 1fr;position:relative;align-items:center;min-height:var(--header);border-bottom:1px solid var(--ink)}.wordmark{display:inline-flex;align-items:center;width:max-content;min-height:44px;font-size:clamp(27px,2.5vw,38px);font-weight:700;letter-spacing:-.06em;text-decoration:none;line-height:1}.navigation{display:flex;gap:clamp(22px,4vw,65px)}.navigation a,.header-contact,.menu-toggle{display:inline-flex;align-items:center;gap:.35em;min-height:44px;text-decoration:none;font-size:clamp(15px,1.2vw,18px);font-weight:550}.header-contact{justify-self:end}.navigation a:hover,.header-contact:hover{text-decoration:underline;text-underline-offset:5px}.menu-toggle{display:none;background:none;border:0;padding:0}
+.hero-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,34%);gap:clamp(22px,3vw,48px);align-items:end;padding-block:clamp(30px,3.2vw,54px) clamp(18px,2.2vw,36px)}.hero h1{font-size:clamp(57px,7.7vw,124px);font-weight:620;letter-spacing:-.044em;line-height:.95}.type-line{display:block}.hero-aside p{font-size:clamp(18px,1.57vw,24px);line-height:1.4;max-width:34ch;color:var(--quiet);margin-bottom:8px}.text-link{display:inline-flex;align-items:center;justify-content:space-between;gap:.55em;min-height:44px;max-width:100%;width:fit-content;border:0;border-bottom:1px solid currentColor;background:transparent;padding:0;text-decoration:none;font-size:clamp(16px,1.3vw,20px);font-weight:600;text-align:left}.text-link:hover .icon,.header-contact:hover .icon{transform:translateX(4px)}.hero-aside .text-link:hover .icon{transform:translateY(4px)}.text-link:hover{text-decoration:underline;text-underline-offset:5px}
+.collections{margin-top:clamp(8px,1.3vw,20px)}.collection-overview{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-bottom:12px;border-bottom:1px solid var(--rule);font-weight:550;font-size:clamp(20px,2vw,30px);letter-spacing:-.025em}.collection-overview span{font-size:14px;color:var(--quiet);font-weight:400;letter-spacing:0}.collection{margin-top:clamp(66px,9vw,138px);scroll-margin-top:12px}.collection:first-of-type{margin-top:clamp(20px,2.8vw,42px)}.collection-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,32%);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(10px,1.5vw,24px)}.collection-name{font-size:clamp(15px,1.23vw,18px);font-weight:550;margin-bottom:10px;color:var(--quiet)}.collection-intro h3{font-size:clamp(45px,5.35vw,86px);font-weight:620;line-height:1.02;letter-spacing:-.044em;color:var(--ink)}.collection-copy p{font-size:clamp(17px,1.5vw,23px);line-height:1.48;max-width:35ch;color:var(--quiet)}.collection-copy .text-link{margin-top:10px}.scene{position:relative;height:clamp(245px,79vw,840px);max-height:82svh;isolation:isolate;background:transparent;overflow:clip}.scene img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;padding-block:clamp(10px,1.2vw,20px)}.scene .asset-note{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:25px;color:var(--quiet);font-size:15px;pointer-events:none}.collection-caption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 20px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:clamp(15px,1.1vw,17px);line-height:1.45;color:var(--quiet)}.collection-caption small{display:block;font-size:13px;margin-top:3px;color:var(--quiet)}.collection-caption .text-link{border-bottom:0;color:var(--ink)}
+.services,.studio{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(26px,4.5vw,76px);margin-top:clamp(68px,9vw,144px)}.display{font-size:clamp(45px,6.4vw,100px);line-height:.98;letter-spacing:-.044em;font-weight:620}.services .display{font-size:clamp(43px,5.7vw,88px)}.service-list{border-top:1px solid var(--ink)}.service-list details{border-bottom:1px solid var(--ink)}.service-list summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:62px;padding:clamp(16px,2vw,30px) 0;list-style:none;font-size:clamp(20px,2.15vw,33px);font-weight:600;line-height:1.18;letter-spacing:-.028em}.service-list summary::-webkit-details-marker{display:none}.service-list summary .icon{width:24px;height:24px}.service-list details[open] .icon{transform:rotate(45deg)}.service-list p{font-size:clamp(18px,1.7vw,25px);line-height:1.45;color:var(--quiet);max-width:43ch;padding-bottom:24px}.studio{grid-template-columns:1fr 3.1fr}.studio h2{font-size:clamp(21px,2.2vw,32px);font-weight:550;letter-spacing:-.03em}.studio p{font-size:clamp(36px,5.3vw,82px);line-height:1.04;letter-spacing:-.044em;font-weight:620;max-width:22ch}
+.contact{margin-top:clamp(70px,9vw,144px);background:#191818;color:#fff;padding:clamp(48px,6.4vw,96px) 0 24px}.contact .display{font-size:clamp(54px,8.7vw,132px)}.contact-note{margin-top:18px;max-width:45ch;font-size:clamp(17px,1.5vw,23px);line-height:1.4;color:#e0e0e0}.contact :focus-visible{outline-color:#fff}.outline-button,.solid-button{display:inline-flex;align-items:center;justify-content:space-between;gap:clamp(18px,4vw,52px);min-height:48px;padding:10px 18px;border:1px solid currentColor;font-size:clamp(17px,2vw,24px);font-weight:600;line-height:1.15}.outline-button{background:transparent;color:inherit;margin-top:clamp(24px,3vw,45px)}.outline-button:hover{background:#fff;color:#191818}.footer-base{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:clamp(42px,5vw,80px);padding-top:14px;border-top:1px solid currentColor}.footer-base .wordmark{font-size:27px}.footer-base p{font-size:16px}
+dialog{width:min(540px,calc(100% - 26px));max-height:calc(100% - 26px);padding:0;border:0;color:var(--ink);background:#fff;overscroll-behavior:contain}dialog::backdrop{background:#17171799}.dialog-body{padding:clamp(22px,4vw,42px);position:relative}.dialog-body h2{font-size:clamp(36px,6vw,52px);letter-spacing:-.045em;line-height:1.05;padding-right:35px;margin-bottom:12px}.dialog-body p{font-size:17px;line-height:1.45;color:var(--quiet)}.dialog-close{position:absolute;right:10px;top:10px}.icon-button{display:grid;place-items:center;width:44px;height:44px;border:0;background:transparent;font-size:21px}.icon-button:hover{background:#eee}.stamp-card{background:#191818;color:#fff;padding:20px;margin:22px 0}.stamp-card p{color:inherit}.stamp-count{font-size:clamp(62px,16vw,90px);font-weight:700;line-height:.9;letter-spacing:-.06em}.stamp-marks{display:flex;gap:8px;margin:18px 0}.stamp-marks span{width:clamp(19px,5vw,30px);aspect-ratio:1;border:1px solid currentColor;border-radius:50%}.stamp-marks .marked{background:#fff}.dialog-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}.solid-button{background:#191818;color:white;border-color:#191818;font-size:18px}.solid-button:hover:not(:disabled){background:#444}.solid-button:disabled{background:#eee;color:#555;border-color:#eee}.brief,.message-result{display:grid;gap:8px;margin-top:20px}.dialog-body label{font-size:17px;font-weight:600}.dialog-body :is(input,select,textarea){min-width:0;width:100%;padding:10px;border:1px solid #827d76;border-radius:0;background:#fff;color:#191818;font-size:17px}.dialog-body textarea{resize:vertical}.brief button{justify-self:start;margin-top:6px}.feedback:not(:empty){margin-top:12px}.wedding-demo-body{background:#f9f5e9;color:#453a32}.wedding-demo-body h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em}.invitation-note{text-transform:uppercase;letter-spacing:.1em;font-size:13px!important;margin-bottom:12px}
+@media(max-width:760px){:root{--header:60px}.header-inner{grid-template-columns:1fr auto}.header-contact{grid-column:2;grid-row:1}.navigation{grid-column:1/-1;flex-wrap:wrap;gap:6px 18px}.enhanced .menu-toggle{display:inline-flex}.enhanced .header-inner{grid-template-columns:1fr auto auto;gap:12px}.enhanced .header-contact{grid-column:3}.enhanced .navigation{display:none;position:absolute;inset:100% calc(-1 * var(--gutter)) auto;background:#fff;padding:8px var(--gutter) 14px;border-bottom:1px solid var(--rule)}.enhanced .menu-toggle[aria-expanded=true]+.navigation{display:grid}.enhanced .menu-toggle[aria-expanded=true] .icon{transform:rotate(45deg)}.hero-intro,.collection-intro,.services,.studio{grid-template-columns:minmax(0,1fr);gap:16px}.hero h1{font-size:clamp(44px,10.7vw,78px)}.hero-aside p{margin-bottom:4px}.collection-intro h3{font-size:clamp(38px,9vw,65px)}.collection-copy p{max-width:42ch}.collection-copy .text-link{margin-top:4px}.scene{margin-inline:-8px;height:clamp(245px,83vw,620px);max-height:65svh}.collection-caption{align-items:flex-start}.collection-overview span{display:none}.studio p{font-size:clamp(34px,8vw,66px)}.contact .display{font-size:clamp(50px,11.3vw,86px)}}
+@media(max-width:350px){:root{--gutter:16px}.hero h1{font-size:38px}.collection-intro h3{font-size:35px}.enhanced .header-inner{gap:8px}.navigation a,.header-contact,.menu-toggle{font-size:14px}}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:dialog-in .3s var(--ease) both}@keyframes dialog-in{from{opacity:0;transform:translateY(8px)}}}
+@media(prefers-reduced-motion:reduce){.icon{transition:none}.text-link:hover .icon,.header-contact:hover .icon{transform:none}}
+
+/* Palette study only: original composition and transparent product art remain untouched. */
+.hero-aside .text-link{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 18px;gap:14px;transition:background-color .2s,color .2s}
+.hero-aside .text-link:hover{background:var(--accent);color:#fff;text-decoration:none}
+.header-contact .icon,.collection-copy .text-link .icon,.collection-caption .text-link .icon,.service-list summary .icon{color:var(--accent)}
+.collection-copy .text-link,.collection-caption .text-link{color:var(--ink)}
+.collection-copy .text-link:hover,.collection-caption .text-link:hover,.header-contact:hover,.navigation a:hover{color:var(--accent)}
+.service-list summary:hover{color:var(--accent)}
+.contact .outline-button{background:var(--accent);color:#fff;border-color:var(--accent);border-radius:999px;padding-inline:23px;transition:background-color .2s,border-color .2s}
+.contact .outline-button:hover{background:var(--lavender);border-color:var(--lavender);color:var(--ink)}
+.contact .footer-base .wordmark:hover{color:var(--lavender)}
+#contact-dialog .solid-button,#demo .solid-button:not(:disabled){background:var(--accent);border-color:var(--accent);color:#fff}
+#contact-dialog .solid-button:hover,#demo .solid-button:hover:not(:disabled){background:var(--accent-hover);border-color:var(--accent-hover)}
+@media(prefers-reduced-motion:reduce){.hero-aside .text-link,.contact .outline-button{transition:none}}
+
+/* Purple Showcase — one full-width product stage per collection.
+   Cards organize text only. The original transparent artwork sits on the white page. */
+:root{--section-surface:#f5f5f7;--card-radius:clamp(20px,2.3vw,32px);--card-gap:clamp(14px,1.5vw,24px)}
+.header-inner{border-bottom:0}
+.collections{background:#fff;padding-block:clamp(18px,3vw,42px) 0;margin-top:clamp(12px,2vw,32px)}
+.collection-overview{border:0;padding:0;margin-bottom:clamp(22px,3vw,40px);font-size:clamp(30px,4vw,59px);font-weight:620;letter-spacing:-.04em;line-height:1.03;align-items:end}
+.collection-overview span{font-size:clamp(15px,1.35vw,19px);max-width:23ch;text-align:right;line-height:1.35}
+.product-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(48px,6vw,96px)}
+.product-grid .collection{margin:0;min-width:0;display:flex;flex-direction:column;gap:clamp(12px,2vw,30px);background:transparent;border:0;scroll-margin-top:12px}
+.product-grid .collection-intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:end;gap:clamp(20px,4vw,66px);padding:clamp(24px,3.3vw,52px);margin:0;background:var(--section-surface);border-radius:var(--card-radius)}
+.product-grid .collection-name{font-size:clamp(15px,1.25vw,18px);color:var(--quiet);margin-bottom:12px;letter-spacing:0}
+.product-grid .collection-intro h3{font-size:clamp(42px,5.4vw,84px);line-height:1.01;letter-spacing:-.044em;color:var(--ink)}
+.product-grid .collection-copy p{font-size:clamp(17px,1.5vw,23px);line-height:1.45;color:var(--quiet);max-width:37ch}
+.product-grid .collection-copy .text-link{border:0;background:var(--accent);color:white;border-radius:999px;padding:10px 20px;min-height:44px;font-size:clamp(16px,1.25vw,19px);margin-top:16px;gap:12px;text-decoration:none}
+.product-grid .collection-copy .text-link .icon{color:inherit}
+.product-grid .collection-copy .text-link:hover{background:var(--accent-hover);color:white}
+/* Large, unframed showcase: no card, clipping frame, tint, shadow, or added image. */
+.product-grid .scene{position:relative;background:transparent;width:100%;height:auto;aspect-ratio:4/3;max-height:820px;flex:none;margin:0;overflow:visible}
+.product-grid .business .scene{aspect-ratio:1672/941}
+.product-grid .food .scene{aspect-ratio:1430/1100}
+.product-grid .weddings .scene{aspect-ratio:1448/1086}
+.product-grid .scene img{padding:clamp(4px,.65vw,10px);object-fit:contain;object-position:center}
+.product-grid .collection-caption{background:var(--section-surface);border:0;border-radius:var(--card-radius);padding:clamp(18px,2vw,30px);display:flex;align-items:center;justify-content:space-between;gap:12px 24px;font-size:clamp(15px,1.25vw,19px);line-height:1.4;width:100%}
+.product-grid .collection-caption .text-link{font-size:clamp(16px,1.25vw,19px);border:0;min-height:44px;color:var(--ink);padding:0;text-decoration:none}
+.product-grid .collection-caption .text-link:hover{color:var(--accent)}
+.product-grid .collection-caption small{font-size:13px}
+.services{display:block;margin-top:clamp(52px,7vw,100px)}
+.services .display{font-size:clamp(34px,5vw,73px);margin-bottom:clamp(22px,3vw,38px)}
+.services .display br{display:none}
+.services .display br::after{content:' '}
+.service-list{border:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--card-gap)}
+.process-card{background:var(--section-surface);border-radius:var(--card-radius);padding:clamp(22px,2.5vw,38px);min-width:0}
+.step-number{font-size:clamp(30px,3vw,48px);font-weight:620;letter-spacing:-.05em;color:var(--accent);display:block;line-height:1;margin-bottom:clamp(18px,2.2vw,33px)}
+.process-card h3{font-size:clamp(23px,2.25vw,34px);font-weight:620;letter-spacing:-.035em;line-height:1.12;margin:0 0 10px}
+.process-card p{font-size:clamp(16px,1.3vw,19px);padding:0;line-height:1.48}
+.studio{background:var(--section-surface);border-radius:var(--card-radius);padding:clamp(25px,4vw,64px);margin-top:clamp(50px,7vw,100px)}
+.footer-base{border:0}
+
+@media(max-width:760px){
+ .collection-overview{font-size:clamp(31px,7.2vw,48px)}
+ .collection-overview span{display:none}
+ .product-grid{gap:44px}
+ .product-grid .collection-intro{grid-template-columns:minmax(0,1fr);gap:16px;padding:24px}
+ .product-grid .collection-intro h3{font-size:clamp(35px,9vw,65px)}
+ .product-grid .collection-copy p{font-size:17px;max-width:42ch}
+ .product-grid .collection-copy .text-link{margin-top:12px;padding-inline:16px}
+ .product-grid .scene{max-height:none}
+ .product-grid .collection-caption{flex-direction:column;align-items:flex-start;padding:20px;gap:8px}
+ .service-list{grid-template-columns:1fr;gap:16px}
+ .process-card{padding:24px}.studio{gap:16px}
+}
+@media(max-width:350px){.product-grid .collection-intro{padding:18px}.product-grid .collection-intro h3{font-size:32px}.product-grid .collection-copy .text-link{font-size:15px;padding-inline:12px}}
+@media(prefers-reduced-motion:no-preference){.product-grid .collection-copy .text-link{transition:background-color .2s,color .2s}}
+
+/* Secondary demo actions inside the main editorial card. */
+.product-grid .collection-copy .demo-link{background:transparent;color:var(--accent);border:0;border-radius:0;padding:0;margin:6px 0 0;display:flex;justify-content:flex-start;gap:8px;text-align:left;max-width:100%}
+.product-grid .collection-copy .demo-link:hover{background:transparent;color:var(--accent-hover);text-decoration:underline;text-underline-offset:4px}
+/* Mobile mockups: use the available viewport, keep artwork transparent and uncropped. */
+@media(max-width:760px){
+ .product-grid .scene{
+   width:calc(100% + 2 * (var(--gutter) - 4px));
+   margin-inline:calc(4px - var(--gutter));
+   max-height:none;
+ }
+ .product-grid .scene img{padding:0;object-fit:contain}
+}
+
+
+/* MAMBO Cards — clean editorial typography and purple wordmark. */
+.wordmark{font-family:"Arial Black",Arial,Helvetica,sans-serif;font-weight:900;font-synthesis:weight;font-size:clamp(37px,3.45vw,52px);letter-spacing:-.085em;line-height:1;color:var(--accent);-webkit-text-stroke:.65px currentColor;padding-right:.1em;text-decoration:none}
+.site-header{background:#fff}
+.hero-kicker{font-size:clamp(12px,1vw,15px);line-height:1.3;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:clamp(14px,1.8vw,26px)}
+.hero-intro{padding-top:clamp(38px,5vw,78px);padding-bottom:clamp(28px,4vw,56px)}
+.hero h1{font-size:clamp(54px,7.15vw,112px);font-weight:650;letter-spacing:-.06em;line-height:.95}
+.hero h1 .hero-accent{color:var(--accent)}
+.hero-aside p{max-width:34ch}
+.collection-overview .collection-brand{font-family:"Arial Black",Arial,Helvetica,sans-serif;font-weight:900;font-synthesis:weight;font-size:inherit;line-height:1;letter-spacing:-.075em;color:var(--ink)}
+.collection-overview .collection-brand-dot{display:inline;font-size:inherit;line-height:inherit;color:var(--accent);font-weight:inherit;letter-spacing:inherit}
+.collection-overview .collection-subtitle{display:block;font-size:clamp(15px,1.35vw,19px);max-width:25ch}
+.product-grid .collection-name{font-size:clamp(12px,1.05vw,16px);font-weight:650;letter-spacing:.075em;text-transform:uppercase;color:var(--ink)}
+.product-grid .collection-intro h3{font-weight:650;letter-spacing:-.052em;line-height:1.02}
+.collection-index{font-variant-numeric:tabular-nums;margin-right:.6em;color:var(--accent)}
+.process-card h3{font-weight:650;letter-spacing:-.035em}
+.services .display,.studio p,.contact .display{font-weight:650;letter-spacing:-.052em}
+.contact .wordmark{color:var(--lavender);font-size:34px}
+@media(max-width:760px){.hero-intro{padding-top:32px;padding-bottom:28px;gap:18px}.hero-kicker{margin-bottom:14px}.hero h1{font-size:clamp(48px,12vw,76px)}.wordmark{font-size:36px}.collection-overview{align-items:start;flex-direction:column;gap:8px}.collection-overview .collection-subtitle{max-width:unset;text-align:left}.collection-overview .collection-brand-dot{display:inline}}
+@media(max-width:350px){.hero h1{font-size:42px}.wordmark{font-size:30px}}
+
+/* About MAMBO: text hierarchy within the existing studio card. */
+.studio .studio-copy{min-width:0}
+.studio .studio-headline span{color:var(--accent)}
+.studio .studio-description{font-size:clamp(17px,1.5vw,23px);font-weight:400;line-height:1.45;letter-spacing:0;max-width:42ch;margin-top:clamp(14px,2vw,28px);color:var(--quiet)}
+.studio .studio-signature{font-size:clamp(11px,1vw,14px);font-weight:650;line-height:1.4;letter-spacing:.075em;text-transform:uppercase;color:var(--accent);max-width:none;border-top:1px solid var(--rule);padding-top:16px;margin-top:clamp(20px,3vw,40px)}
+/* Editorial refinement: one wordmark, one hero statement, one quiet section heading. */
+.hero h1{font-size:clamp(54px,6.8vw,106px);font-weight:620;letter-spacing:-.042em;line-height:1.025}
+.hero-kicker{margin-bottom:clamp(16px,2vw,28px)}
+.hero-intro{padding-bottom:clamp(24px,3vw,46px)}
+.collections{margin-top:0;padding-top:clamp(16px,2.5vw,36px)}
+.collection-overview{font-size:clamp(24px,2.5vw,38px);font-weight:600;line-height:1.15;letter-spacing:-.035em;border-bottom:1px solid var(--rule);padding-bottom:clamp(12px,1.5vw,20px);margin-bottom:clamp(20px,2.5vw,36px)}
+@media(max-width:760px){.hero h1{font-size:clamp(44px,11.7vw,76px);line-height:1.025}.hero-intro{padding-bottom:26px}.hero-kicker{margin-bottom:16px}.collection-overview{font-size:28px}}
+@media(max-width:350px){.hero h1{font-size:40px}.collection-overview{font-size:25px}}
+/* Interactive Cards demo — fixed phone silhouette, independently fitted scrolling viewport. */
+.hero-with-demo{grid-template-columns:minmax(0,1fr) minmax(0,400px);max-width:1280px;margin-inline:0 auto;align-items:center;gap:clamp(32px,4vw,64px);padding-top:clamp(26px,3vw,48px);padding-bottom:clamp(36px,5vw,76px)}
+.hero-copy{min-width:0}
+.hero-with-demo h1{font-size:clamp(51px,6.2vw,102px);line-height:1.025}
+.hero-with-demo .hero-aside{margin-top:clamp(21px,2.6vw,39px)}
+.hero-with-demo .hero-aside p{max-width:35ch;margin-bottom:12px}
+.hero-demo{margin:0;min-width:0;width:100%;max-width:400px;justify-self:start}
+.demo-device{--bezel:9px;--top:39px;--bottom:25px;position:relative;width:100%;aspect-ratio:76.7/159.9;box-sizing:border-box;display:block;background:#202020;border:1px solid #555;border-radius:50px;box-shadow:0 18px 36px #1b15201c,0 3px 8px #1b15201a,inset 0 0 0 1px #383838;overflow:hidden}
+.demo-device-top{position:absolute;top:var(--bezel);left:var(--bezel);right:var(--bezel);height:var(--top);background:#fff;border-radius:41px 41px 0 0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 17px;color:#171717;font-size:10px;font-weight:650}
+.demo-device-top i{width:90px;height:23px;border-radius:99px;background:#202020;display:block}
+.demo-device-top span:last-child{text-align:right}
+.demo-device iframe{position:absolute;inset:calc(var(--bezel) + var(--top)) var(--bezel) calc(var(--bezel) + var(--bottom));width:calc(100% - 2 * var(--bezel));height:calc(100% - 2 * var(--bezel) - var(--top) - var(--bottom));min-height:0;min-width:0;max-width:none;border:0;display:block;background:#fff}
+.demo-device-bottom{position:absolute;bottom:var(--bezel);left:var(--bezel);right:var(--bezel);height:var(--bottom);display:grid;place-items:center;background:#fff;border-radius:0 0 41px 41px}
+.demo-device-bottom span{width:106px;height:5px;border-radius:99px;background:#202020}
+.hero-demo figcaption{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:0 12px;flex-wrap:wrap;color:var(--quiet);font-size:12px;line-height:1.4;text-align:center}
+.hero-demo figcaption a{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:var(--accent);text-underline-offset:3px}
+@media(max-width:1020px) and (min-width:761px){.hero-with-demo{gap:28px;grid-template-columns:minmax(0,1fr) minmax(0,330px)}.hero-with-demo h1{font-size:clamp(48px,6.2vw,72px)}}
+@media(max-width:760px){.hero-with-demo{grid-template-columns:minmax(0,1fr);max-width:none;gap:28px;padding-block:32px 36px}.hero-with-demo h1{font-size:clamp(43px,11.7vw,76px)}.hero-with-demo .hero-aside{margin-top:20px}.hero-demo figcaption{font-size:11px}}
+@media(max-width:350px){.hero-with-demo h1{font-size:39px}.demo-device{--bezel:6px;--top:30px;--bottom:18px;border-radius:37px}.demo-device-top{border-radius:30px 30px 0 0}.demo-device-bottom{border-radius:0 0 30px 30px}}
+@media(min-width:1021px) and (max-width:1250px){.hero-with-demo{grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:36px}.hero-with-demo h1{font-size:clamp(58px,6vw,82px)}}
+@media(max-width:760px){.demo-device{--bezel:7px;--top:34px;--bottom:22px;border-radius:44px}.demo-device-top{border-radius:36px 36px 0 0}.demo-device-bottom{border-radius:0 0 36px 36px}.demo-device-top i{width:78px;height:20px}}
+@media(max-width:350px){.demo-device{--bezel:6px;--top:30px;--bottom:18px;border-radius:37px}.demo-device-top{border-radius:30px 30px 0 0}.demo-device-bottom{border-radius:0 0 30px 30px}}
+/* V30: responsive device and explicit in-place demo activation. */
+.demo-preview{position:absolute;inset:calc(var(--bezel) + var(--top)) var(--bezel) calc(var(--bezel) + var(--bottom));z-index:2;display:grid;place-items:center;background:rgba(20,15,19,.21);cursor:pointer;touch-action:pan-y}
+.demo-start{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 21px;border:0;border-radius:999px;background:#fff;color:#181619;font-size:15px;font-weight:650;line-height:1.15;white-space:nowrap;box-shadow:0 6px 22px #0002}
+.demo-start span{font-size:17px;line-height:1}
+.demo-start:hover{background:#f5f4f4}
+.demo-start:focus-visible{outline:2px solid #6338e8;outline-offset:3px}
+@media(max-width:760px){
+ .hero-with-demo{gap:24px}
+ 
+ .demo-device{--bezel:7px;--top:34px;--bottom:21px;border-radius:43px}
+ .demo-device-top{border-radius:35px 35px 0 0}
+ .demo-device-bottom{border-radius:0 0 35px 35px}
+ .demo-start{font-size:16px;min-height:52px;padding-inline:24px}
+ .hero-demo figcaption{margin-top:8px}
+}
+@media(max-width:350px){
+ 
+ .demo-device{--bezel:6px;--top:30px;--bottom:18px;border-radius:37px}
+ .demo-device-top{border-radius:30px 30px 0 0}
+ .demo-device-bottom{border-radius:0 0 30px 30px}
+ .demo-start{font-size:14px;min-height:48px;padding-inline:18px}
+}
+/* V31: visible by default, independent activation, high-contrast centered pill. */
+.demo-preview{z-index:10;background:rgba(20,15,19,.23);place-items:start center;padding-top:clamp(140px,42%,280px)}
+.demo-start{color:#181619;text-decoration:none;box-shadow:0 5px 24px #0003;font-weight:700}
+.demo-start:hover{color:#181619;text-decoration:none}
+@media(max-width:760px){.demo-preview{place-items:center;padding-top:0}.demo-start{font-size:14px;min-height:46px;padding-inline:18px}}
+/* V35: single mobile sizing rule; desktop unchanged. */
+@media(max-width:760px){
+ .hero-with-demo .hero-demo{width:300px;width:min(80vw,300px,100%);max-width:300px;justify-self:center;margin-inline:auto}
+ .hero-with-demo .demo-device{width:100%;max-width:300px;--bezel:7px;--top:32px;--bottom:20px;border-radius:37px}
+ .hero-with-demo .demo-device-top{border-radius:29px 29px 0 0;padding-inline:13px;font-size:10px}
+ .hero-with-demo .demo-device-top i{width:72px;height:19px}
+ .hero-with-demo .demo-device-bottom{border-radius:0 0 29px 29px}
+ .hero-with-demo .demo-device-bottom span{width:86px;height:4px}
+ .hero-with-demo .demo-start{font-size:14px;min-height:46px;padding-inline:17px}
+}
+</style>
+</head>
+<body id="inicio">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="arrow-diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol><symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol><symbol id="arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol></svg>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header class="site-header"><div class="header-inner shell"><a class="wordmark" href="#inicio" aria-label="MAMBO, inicio" translate="no">mambo.</a><button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menú <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button><nav class="navigation" id="navigation" aria-label="Principal"><a href="#business">Tarjetas</a><a href="#food">Restaurantes</a><a href="#weddings">Eventos</a></nav><a class="header-contact" href="#contact">Hablemos <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a></div></header>
+<main id="main" tabindex="-1">
+<section class="hero shell" aria-labelledby="hero-title"><div class="hero-intro hero-with-demo"><div class="hero-copy"><div class="hero-main"><p class="hero-kicker">CARDS / 001</p><h1 id="hero-title"><span class="type-line">Tu mundo.</span><span class="type-line hero-accent">En un enlace.</span></h1></div><div class="hero-aside"><p>Soluciones digitales para conectar con tus clientes, hacer crecer tu negocio y compartir tus grandes momentos.</p><a class="text-link" href="#work">Explorar productos <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a></div></div><figure class="hero-demo" aria-label="Demostración interactiva de MAMBO Cards"><div class="demo-device"><div class="demo-device-top" aria-hidden="true"><span>9:41</span><i></i><span>● ▰</span></div><iframe src="demo-cafe.html?v=29" title="Café Calma: sitio web de ejemplo interactivo" loading="eager" sandbox="allow-scripts allow-same-origin" width="278" height="542"></iframe><div class="demo-device-bottom" aria-hidden="true"><span></span></div><div class="demo-preview" id="demo-preview"><a href="demo-cafe.html?v=29" id="demo-start" class="demo-start">Toca para probar <span aria-hidden="true">↗</span></a></div></div><figcaption><span>Demo interactiva · Café Calma</span><a href="demo-cafe.html?v=29" target="_blank" rel="noopener">Abrir en pantalla completa <span aria-hidden="true">↗</span></a></figcaption></figure><script>
+(function(){
+ const preview=document.getElementById('demo-preview'),start=document.getElementById('demo-start'),frame=document.querySelector('.demo-device iframe');
+ if(!preview||!start||!frame)return;
+ frame.setAttribute('tabindex','-1');
+ preview.addEventListener('click',function(e){e.preventDefault();preview.hidden=true;frame.removeAttribute('tabindex');try{frame.focus({preventScroll:true})}catch(_){frame.focus()}});
+})();
+</script></div></section>
+<section class="collections" id="work" aria-labelledby="work-title"><div class="shell collection-inner"><h2 class="collection-overview" id="work-title">La colección</h2><div class="product-grid">
+<article class="collection business" id="business" aria-labelledby="business-title"><div class="collection-intro"><div><p class="collection-name" lang="en"><span class="collection-index" aria-hidden="true">01 /</span>Business</p><h3 id="business-title"><span class="type-line">Mucho más que</span><span class="type-line">una tarjeta.</span></h3></div><div class="collection-copy"><p>Tus servicios, redes, contacto y negocio en un solo lugar. Comparte tu tarjeta digital y convierte nuevas conexiones en oportunidades.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="business" aria-haspopup="dialog">Quiero mi tarjeta <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div></div><div class="scene"><img src="assets/business-campaign.webp" width="1672" height="941" fetchpriority="high" decoding="async" alt="Tarjetas profesionales esmeralda y un teléfono con un perfil digital de muestra."></div></article>
+<article class="collection food" id="food" aria-labelledby="food-title"><div class="collection-intro"><div><p class="collection-name" lang="en"><span class="collection-index" aria-hidden="true">02 /</span>Food</p><h3 id="food-title"><span class="type-line">Que vuelvan</span><span class="type-line">por más.</span></h3></div><div class="collection-copy"><p>Menús digitales y programas de lealtad para conectar con tus comensales, recompensar sus visitas y convertirlos en clientes habituales.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="food" aria-haspopup="dialog">Para mi restaurante <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button><button class="text-link demo-link" type="button" data-dialog="demo" aria-haspopup="dialog">Probar tarjeta de lealtad <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div></div><div class="scene"><img src="assets/food-mockup-v10.webp" width="1430" height="1100" loading="lazy" decoding="async" alt="Teléfono con tarjeta digital de fidelización de muestra y dos vasos de café."></div></article>
+<article class="collection weddings" id="weddings" aria-labelledby="weddings-title"><div class="collection-intro"><div><p class="collection-name" lang="en"><span class="collection-index" aria-hidden="true">03 /</span>Celebrations</p><h3 id="weddings-title"><span class="type-line">Grandes momentos.</span><span class="type-line">Un solo enlace.</span></h3></div><div class="collection-copy"><p>Invitaciones digitales para bodas, XV años y celebraciones especiales. Comparte cada detalle y reúne a tus invitados en un solo lugar.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="weddings" aria-haspopup="dialog">Crear mi invitación <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button><button class="text-link demo-link" type="button" data-dialog="wedding-demo" aria-haspopup="dialog">Ver invitación de muestra <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div></div><div class="scene"><img src="assets/weddings-luxury-v3.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Dos teléfonos con una invitación de boda de muestra en marfil y verde salvia."></div></article>
+</div></div></section>
+<section class="services shell" id="services" aria-labelledby="services-title"><h2 class="display" id="services-title">Así de simple.</h2><div class="service-list"><article class="process-card"><span class="step-number" aria-hidden="true">01</span><h3>Elige.</h3><p>Encuentra el producto digital que necesitas.</p></article><article class="process-card"><span class="step-number" aria-hidden="true">02</span><h3>Personaliza.</h3><p>Nosotros lo adaptamos a tu estilo, tu marca y tus necesidades.</p></article><article class="process-card"><span class="step-number" aria-hidden="true">03</span><h3>Comparte.</h3><p>Recibe tu enlace y llévalo contigo a todas partes.</p></article></div></section>
+<section class="studio shell" id="about" aria-labelledby="studio-title"><h2 id="studio-title" lang="en">ABOUT MAMBO.</h2><div class="studio-copy"><p class="studio-headline" lang="en">Tech with <span>culture.</span></p><p class="studio-description">Somos un estudio tecnológico independiente. Creamos productos y soluciones digitales para la vida real.</p><p class="studio-signature">Cultura digital mexicana.</p></div></section>
+</main>
+<footer class="contact" id="contact"><div class="shell"><h2 class="display" lang="en">Let’s mambo.</h2><p class="contact-note">Tu próxima idea empieza aquí. Por ahora, puedes preparar y copiar tu mensaje.</p><button class="outline-button" type="button" data-dialog="contact-dialog" aria-haspopup="dialog">Hablemos <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button><div class="footer-base"><a class="wordmark" href="#inicio" aria-label="MAMBO, volver al inicio">mambo.</a><p>Cultura digital mexicana © 2026</p></div></div></footer>
+<dialog id="demo" aria-labelledby="demo-title"><div class="dialog-body"><form class="dialog-close" method="dialog"><button class="icon-button" aria-label="Cerrar demostración"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form><h2 id="demo-title">Club del café.</h2><p>Simula visitas. Esta demo no registra compras reales.</p><div class="stamp-card"><div class="stamp-count" id="counter" aria-hidden="true">4/6</div><div class="stamp-marks" aria-hidden="true"><span class="marked"></span><span class="marked"></span><span class="marked"></span><span class="marked"></span><span></span><span></span></div><p id="demo-message" role="status">4 de 6 visitas. Te faltan dos para un café.</p></div><div class="dialog-actions"><button class="solid-button" id="stamp" type="button">Simular una visita</button><button class="text-link" id="reset" type="button">Reiniciar</button></div></div></dialog>
+<dialog id="wedding-demo" aria-labelledby="wedding-demo-title"><div class="dialog-body wedding-demo-body"><form class="dialog-close" method="dialog"><button class="icon-button" aria-label="Cerrar invitación"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form><p class="invitation-note">Invitación de muestra</p><h2 id="wedding-demo-title">Elena &amp; Mateo</h2><p>18 de septiembre de 2027 · Oaxaca, México</p><form class="brief" id="wedding-rsvp"><label for="guest-response">¿Nos acompañas?</label><select id="guest-response" required><option value="">Selecciona una respuesta</option><option value="yes">Sí, ahí estaré</option><option value="no">No podré asistir</option></select><button class="solid-button" type="submit">Simular confirmación</button></form><p id="wedding-status" class="feedback" role="status">Ejemplo ficticio. No se guardan datos ni se envían confirmaciones.</p></div></dialog>
+<dialog id="contact-dialog" aria-labelledby="contact-title" aria-describedby="contact-note"><div class="dialog-body"><form class="dialog-close" method="dialog"><button class="icon-button" aria-label="Cerrar contacto"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form><h2 id="contact-title">Cuéntanos tu idea.</h2><p id="contact-note">Prepara un mensaje para copiar. El envío directo aún no está disponible.</p><form class="brief" id="brief"><label for="client-name">Tu nombre</label><input id="client-name" name="name" required maxlength="120" autocomplete="name"><label for="service">¿Qué necesitas?</label><select id="service" name="service" required><option value="">Selecciona un producto</option><option value="business">Tarjeta digital o micrositio</option><option value="food">Menú digital o fidelización</option><option value="weddings">Invitación digital de boda</option></select><label for="idea">Tu idea</label><textarea id="idea" name="idea" rows="3" required maxlength="1600"></textarea><button class="solid-button" type="submit">Preparar mensaje</button></form><div id="message-result" class="message-result" hidden><label for="result">Mensaje preparado</label><textarea id="result" rows="4" readonly></textarea><button id="copy" class="text-link" type="button">Copiar mensaje</button></div><p id="contact-status" class="feedback" role="status"></p></div></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),menu=document.querySelector('.menu-toggle'),nav=$('navigation');document.documentElement.classList.add('enhanced');menu.hidden=false;
+function closeMenu(){menu.setAttribute('aria-expanded','false')}
+menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',String(menu.getAttribute('aria-expanded')!=='true')));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',closeMenu));
+matchMedia('(max-width:760px)').addEventListener('change',closeMenu);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus()}});
+document.querySelectorAll('[data-dialog]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.service){$('service').value=b.dataset.service;$('service').dispatchEvent(new Event('input',{bubbles:true}))}$(b.dataset.dialog).showModal()}));
+let visits=4;const marks=[...document.querySelectorAll('.stamp-marks span')];function renderVisits(){ $('counter').textContent=visits+'/6';marks.forEach((el,i)=>el.classList.toggle('marked',i<visits));$('demo-message').textContent=visits+' de 6 visitas. '+(visits===6?'Recompensa desbloqueada en la demo.':visits===5?'Te falta una visita para un café.':'Te faltan dos para un café.');$('stamp').disabled=visits===6; }$('stamp').addEventListener('click',()=>{visits=Math.min(6,visits+1);renderVisits();if(visits===6)$('reset').focus()});$('reset').addEventListener('click',()=>{visits=4;renderVisits();$('stamp').focus()});
+$('wedding-rsvp').addEventListener('submit',e=>{e.preventDefault();$('wedding-status').textContent=($('guest-response').value==='yes'?'Así se vería una confirmación.':'Así se vería una respuesta de que no podrás asistir.')+' No se enviaron datos.'});
+const brief=$('brief');brief.addEventListener('input',e=>{e.target.setCustomValidity('');$('message-result').hidden=true;$('contact-status').textContent=''});brief.addEventListener('submit',e=>{e.preventDefault();const name=$('client-name').value.trim(),idea=$('idea').value.trim();if(!name||!idea){const input=name?$('idea'):$('client-name');input.setCustomValidity(name?'Cuéntanos tu idea.':'Escribe tu nombre.');input.reportValidity();return}$('result').value='Hola, MAMBO. Soy '+name+'. Me interesa '+$('service').selectedOptions[0].text.toLowerCase()+'.\n\n'+idea;$('message-result').hidden=false;$('contact-status').textContent='Mensaje listo para copiar. No se ha enviado.';$('result').focus()});$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('result').value);$('contact-status').textContent='Mensaje copiado.'}catch{$('result').focus();$('result').select();$('contact-status').textContent='Seleccionamos el mensaje. Cópialo con el teclado o el menú.'}});
+// Original images are remote; a failure is explicitly labelled, never substituted.
+document.querySelectorAll('.scene img').forEach(img=>{const fail=()=>{if(img.parentElement.querySelector('.asset-note'))return;const p=document.createElement('p');p.className='asset-note';p.textContent='Imagen original no disponible en esta vista. Comprueba la conexión a GitHub Pages.';img.hidden=true;img.parentElement.append(p)};img.addEventListener('error',fail);if(img.complete&&!img.naturalWidth)fail()});
+// Optional GSAP enhancement, using the existing project's library, with no hidden content on failure.
+const pref=matchMedia('(prefers-reduced-motion: no-preference)');let loading=false;
+function loadMotion(){if(!pref.matches||loading)return;loading=true;const script=document.createElement('script');script.src='assets/vendor/gsap-scrolltrigger-3.15.1.min.js';script.onload=()=>{if(!window.gsap||!window.ScrollTrigger)return;initMotion(window.gsap,window.ScrollTrigger)};script.onerror=()=>{loading=false};document.head.append(script)}
+pref.addEventListener('change',loadMotion);loadMotion();
+function initMotion(gsap,ScrollTrigger){gsap.registerPlugin(ScrollTrigger);const media=gsap.matchMedia();media.add('(prefers-reduced-motion: no-preference)',()=>{const mobile=matchMedia('(max-width:760px)').matches,d=mobile?.74:1;document.querySelectorAll('.collection').forEach(ch=>{const scene=ch.querySelector('.scene'),img=scene.querySelector('img'),lines=ch.querySelectorAll('.type-line');if(ch.getBoundingClientRect().top>innerHeight)gsap.from(lines,{y:18*d,opacity:.85,stagger:.075,duration:.5,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:ch,start:'top 94%',once:true}});gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:scene,start:'clamp(top 92%)',end:'bottom 10%',scrub:mobile?true:.16}}).fromTo(img,{scale:1-.08*d,y:18*d},{scale:1,y:0,duration:.55}).to(img,{scale:1-.015*d,y:-8*d,duration:.35})});let frame;const observer=new ResizeObserver(()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>ScrollTrigger.refresh())});observer.observe(document.querySelector('main'));return()=>{observer.disconnect();cancelAnimationFrame(frame)}})}
+</script>
+</body>
+</html>
