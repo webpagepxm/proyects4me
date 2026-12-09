@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
 <meta name="description" content="Tarjetas digitales, menús y fidelización para restaurantes e invitaciones de boda.">
-<title>MAMBO — Hecho para compartir</title>
+<title>MAMBO — Estudio digital independiente</title>
 <style>
 @font-face{font-family:Familjen;src:url('assets/familjen-grotesk-variable.ttf') format('truetype');font-weight:400 700;font-style:normal;font-display:swap}
 :root{--paper:#fff;--ink:#191818;--quiet:#515156;--accent:#6338E8;--accent-hover:#4D25C7;--lavender:#BCA6FA;--rule:#d1cfcc;--gutter:clamp(22px,4.2vw,80px);--header:68px;--ease:cubic-bezier(.22,1,.36,1);font-family:Familjen,'Arial',sans-serif;color:var(--ink);background:#fff;scroll-padding-top:calc(var(--header) + 20px);font-synthesis:none}
@@ -101,6 +101,45 @@ dialog{width:min(540px,calc(100% - 26px));max-height:calc(100% - 26px);padding:0
  }
  .product-grid .scene img{padding:0;object-fit:contain}
 }
+
+/* MAMBO — cultural editorial opening. Product artwork and functionality remain unchanged. */
+:root{--accent:#ad351c;--accent-hover:#852711;--lavender:#ffc2aa;--brand-paper:#f4f1e9;--brand-orange:#ff542e}
+.site-header{background:var(--brand-paper)}
+.header-inner{border-bottom:1px solid var(--ink)}
+.wordmark{font-weight:700;letter-spacing:-.085em;transform:skewX(-7deg);padding-right:.12em}
+.site-header .wordmark::after{content:'✳';font-size:.42em;color:var(--accent);align-self:flex-start;margin:.58em 0 0 .22em;letter-spacing:0}
+.hero{background:var(--brand-paper);overflow:hidden}
+.hero-brand{padding-top:clamp(20px,3.1vw,48px);padding-bottom:clamp(16px,2.2vw,32px)}
+.hero-kicker,.hero-edition{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:clamp(10px,1.04vw,15px);font-weight:650;letter-spacing:.055em;text-transform:uppercase;line-height:1.3}
+.hero-kicker span:last-child{text-align:right}
+.hero-kicker span[aria-hidden]{color:var(--accent)}
+.hero-logo{width:100%;height:auto;display:block;margin:clamp(10px,1.4vw,22px) 0;overflow:visible}
+.hero-logo text{font-family:Familjen,Arial,sans-serif;font-weight:700;font-size:280px;fill:var(--ink);letter-spacing:-.07em}
+.hero-edition{border-top:1px solid var(--ink);padding-top:10px}
+.hero-ticker{background:var(--brand-orange);color:#191818;overflow:hidden;border-block:1px solid var(--ink);padding:9px 0}
+.ticker-track{display:flex;width:max-content;align-items:center;white-space:nowrap}
+.ticker-unit{display:inline-flex;align-items:center;gap:clamp(16px,2.8vw,44px);padding-right:clamp(16px,2.8vw,44px);font-weight:700;font-size:clamp(13px,1.65vw,23px);letter-spacing:.025em}
+.ticker-unit b{font-size:1.15em;font-weight:700}
+.hero-intro{grid-template-columns:minmax(0,1fr) minmax(0,32%);padding-block:clamp(27px,4vw,64px) clamp(32px,4.7vw,76px)}
+.hero h1{font-size:clamp(42px,6.15vw,96px);font-weight:700;letter-spacing:-.06em;line-height:.96}
+.hero-emphasis{color:var(--accent)}
+.hero-aside .text-link{background:var(--ink);border-color:var(--ink);color:white;padding-inline:20px}
+.hero-aside .text-link:hover{background:var(--accent);border-color:var(--accent);color:white}
+.collection-index{color:var(--accent);font-weight:700;margin-right:.65em;font-variant-numeric:tabular-nums}
+@media(max-width:760px){
+ .enhanced .navigation{background:var(--brand-paper)}
+ .hero-brand{padding-top:21px;padding-bottom:17px}
+ .hero-logo{margin:10px 0 13px}
+ .hero-kicker,.hero-edition{font-size:10px;letter-spacing:.035em}
+ .hero-intro{grid-template-columns:minmax(0,1fr);gap:18px;padding-block:28px 36px}
+ .hero h1{font-size:clamp(41px,9.2vw,68px)}
+ .hero-aside p{max-width:40ch}
+ .hero-aside .text-link{margin-top:7px}
+}
+@media(max-width:350px){.hero h1{font-size:36px}.hero-kicker,.hero-edition{font-size:9px}}
+@media(prefers-reduced-motion:no-preference){.ticker-track{animation:mambo-ticker 4.8s ease-out 1}@keyframes mambo-ticker{to{transform:translateX(-50%)}}.hero-ticker:hover .ticker-track{animation-play-state:paused}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
+
 </style>
 </head>
 <body id="inicio">
@@ -108,11 +147,19 @@ dialog{width:min(540px,calc(100% - 26px));max-height:calc(100% - 26px);padding:0
 <a class="skip-link" href="#main">Saltar al contenido</a>
 <header class="site-header"><div class="header-inner shell"><a class="wordmark" href="#inicio" aria-label="MAMBO, inicio" translate="no">MAMBO</a><button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menú <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button><nav class="navigation" id="navigation" aria-label="Principal"><a href="#business">Tarjetas</a><a href="#food">Restaurantes</a><a href="#weddings">Bodas</a></nav><a class="header-contact" href="#contact">Hablemos <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a></div></header>
 <main id="main" tabindex="-1">
-<section class="hero shell" aria-labelledby="hero-title"><div class="hero-intro"><h1 id="hero-title"><span class="type-line">Hecho para</span><span class="type-line">compartir.</span></h1><div class="hero-aside"><p>Tarjetas digitales, menús y fidelización para restaurantes e invitaciones de boda. Todo desde tu celular.</p><a class="text-link" href="#work">Explorar productos <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a></div></div></section>
+<section class="hero" aria-labelledby="hero-title">
+<div class="shell hero-brand">
+<div class="hero-kicker"><span>Estudio digital independiente</span><span>Hecho en México <span aria-hidden="true">✳</span></span></div>
+<svg class="hero-logo" viewBox="0 0 1200 235" aria-hidden="true" focusable="false"><g transform="translate(22 0) skewX(-6)"><text x="9" y="207" textLength="1155" lengthAdjust="spacingAndGlyphs">MAMBO</text></g></svg>
+<div class="hero-edition"><span>Diseño con identidad.</span><span>Est. 2026</span></div>
+</div>
+<div class="hero-ticker" aria-hidden="true"><div class="ticker-track"><span class="ticker-unit">DISEÑO <b>✳</b> TECNOLOGÍA <b>✳</b> CULTURA DIGITAL <b>✳</b> </span><span class="ticker-unit">DISEÑO <b>✳</b> TECNOLOGÍA <b>✳</b> CULTURA DIGITAL <b>✳</b> </span><span class="ticker-unit">DISEÑO <b>✳</b> TECNOLOGÍA <b>✳</b> CULTURA DIGITAL <b>✳</b> </span><span class="ticker-unit">DISEÑO <b>✳</b> TECNOLOGÍA <b>✳</b> CULTURA DIGITAL <b>✳</b> </span></div></div>
+<div class="hero-intro shell"><h1 id="hero-title"><span class="type-line">Hacemos lo digital</span><span class="type-line hero-emphasis">diferente.</span></h1><div class="hero-aside"><p>Tarjetas digitales, menús y fidelización para restaurantes e invitaciones de boda. Todo desde tu celular.</p><a class="text-link" href="#work">Descubre MAMBO <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a></div></div>
+</section>
 <section class="collections" id="work" aria-labelledby="work-title"><div class="shell collection-inner"><h2 class="collection-overview" id="work-title">Productos digitales <span>Diseñados para la vida real.</span></h2><div class="product-grid">
-<article class="collection business" id="business" aria-labelledby="business-title"><div class="collection-intro"><div><p class="collection-name" lang="en">Business</p><h3 id="business-title"><span class="type-line">Tu negocio,</span><span class="type-line">en un enlace.</span></h3></div><div class="collection-copy"><p>Tu contacto, tus servicios y tus redes. Una tarjeta digital lista para compartir desde tu celular.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="business" aria-haspopup="dialog">Quiero mi tarjeta <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div></div><div class="scene"><img src="assets/business-campaign.webp" width="1672" height="941" fetchpriority="high" decoding="async" alt="Tarjetas profesionales esmeralda y un teléfono con un perfil digital de muestra."></div></article>
-<article class="collection food" id="food" aria-labelledby="food-title"><div class="collection-intro"><div><p class="collection-name" lang="en">Food</p><h3 id="food-title"><span class="type-line">Que vuelvan</span><span class="type-line">por más.</span></h3></div><div class="collection-copy"><p>Tu menú a un toque. Una tarjeta de lealtad para recompensar a quienes regresan.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="food" aria-haspopup="dialog">Para mi restaurante <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button><button class="text-link demo-link" type="button" data-dialog="demo" aria-haspopup="dialog">Probar tarjeta de lealtad <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div></div><div class="scene"><img src="assets/food-mockup-v10.webp" width="1430" height="1100" loading="lazy" decoding="async" alt="Teléfono con tarjeta digital de fidelización de muestra y dos vasos de café."></div></article>
-<article class="collection weddings" id="weddings" aria-labelledby="weddings-title"><div class="collection-intro"><div><p class="collection-name" lang="en">Weddings</p><h3 id="weddings-title"><span class="type-line">Un gran día.</span><span class="type-line">Un solo enlace.</span></h3></div><div class="collection-copy"><p>La fecha, el lugar, su historia y las confirmaciones de asistencia en una invitación hecha a su manera.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="weddings" aria-haspopup="dialog">Diseñar nuestra invitación <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button><button class="text-link demo-link" type="button" data-dialog="wedding-demo" aria-haspopup="dialog">Ver invitación de muestra <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div></div><div class="scene"><img src="assets/weddings-luxury-v3.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Dos teléfonos con una invitación de boda de muestra en marfil y verde salvia."></div></article>
+<article class="collection business" id="business" aria-labelledby="business-title"><div class="collection-intro"><div><p class="collection-name" lang="en"><span class="collection-index" aria-hidden="true">01 /</span>Business</p><h3 id="business-title"><span class="type-line">Tu negocio,</span><span class="type-line">en un enlace.</span></h3></div><div class="collection-copy"><p>Tu contacto, tus servicios y tus redes. Una tarjeta digital lista para compartir desde tu celular.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="business" aria-haspopup="dialog">Quiero mi tarjeta <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div></div><div class="scene"><img src="assets/business-campaign.webp" width="1672" height="941" fetchpriority="high" decoding="async" alt="Tarjetas profesionales esmeralda y un teléfono con un perfil digital de muestra."></div></article>
+<article class="collection food" id="food" aria-labelledby="food-title"><div class="collection-intro"><div><p class="collection-name" lang="en"><span class="collection-index" aria-hidden="true">02 /</span>Food</p><h3 id="food-title"><span class="type-line">Que vuelvan</span><span class="type-line">por más.</span></h3></div><div class="collection-copy"><p>Tu menú a un toque. Una tarjeta de lealtad para recompensar a quienes regresan.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="food" aria-haspopup="dialog">Para mi restaurante <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button><button class="text-link demo-link" type="button" data-dialog="demo" aria-haspopup="dialog">Probar tarjeta de lealtad <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div></div><div class="scene"><img src="assets/food-mockup-v10.webp" width="1430" height="1100" loading="lazy" decoding="async" alt="Teléfono con tarjeta digital de fidelización de muestra y dos vasos de café."></div></article>
+<article class="collection weddings" id="weddings" aria-labelledby="weddings-title"><div class="collection-intro"><div><p class="collection-name" lang="en"><span class="collection-index" aria-hidden="true">03 /</span>Weddings</p><h3 id="weddings-title"><span class="type-line">Un gran día.</span><span class="type-line">Un solo enlace.</span></h3></div><div class="collection-copy"><p>La fecha, el lugar, su historia y las confirmaciones de asistencia en una invitación hecha a su manera.</p><button class="text-link" type="button" data-dialog="contact-dialog" data-service="weddings" aria-haspopup="dialog">Diseñar nuestra invitación <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button><button class="text-link demo-link" type="button" data-dialog="wedding-demo" aria-haspopup="dialog">Ver invitación de muestra <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button></div></div><div class="scene"><img src="assets/weddings-luxury-v3.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Dos teléfonos con una invitación de boda de muestra en marfil y verde salvia."></div></article>
 </div></div></section>
 <section class="services shell" id="services" aria-labelledby="services-title"><h2 class="display" id="services-title">De tu idea a tu enlace.</h2><div class="service-list"><article class="process-card"><span class="step-number" aria-hidden="true">01</span><h3>Elige tu producto</h3><p>Cuéntanos qué necesitas: una tarjeta, un menú, una experiencia de lealtad o una invitación. Definimos el alcance antes de empezar.</p></article><article class="process-card"><span class="step-number" aria-hidden="true">02</span><h3>Hagámoslo tuyo</h3><p>Trabajamos con tu identidad, tus contenidos y los datos que quieres incluir.</p></article><article class="process-card"><span class="step-number" aria-hidden="true">03</span><h3>Listo para compartir</h3><p>Revisas el resultado y, una vez aprobado, acordamos la publicación de tu enlace.</p></article></div></section>
 <section class="studio shell" id="about" aria-labelledby="studio-title"><h2 id="studio-title">El estudio</h2><p>Lo digital también puede sentirse personal.</p></section>
