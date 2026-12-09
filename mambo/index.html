@@ -166,7 +166,7 @@ dialog{width:min(540px,calc(100% - 26px));max-height:calc(100% - 26px);padding:0
 .demo-start:focus-visible{outline:2px solid #6338e8;outline-offset:3px}
 @media(max-width:760px){
  .hero-with-demo{gap:24px}
- .hero-with-demo .hero-demo{width:min(78vw,310px,100%);max-width:none;justify-self:center}
+ .hero-with-demo .hero-demo{width:min(64vw,250px,100%);max-width:250px;justify-self:center}
  .demo-device{--bezel:7px;--top:34px;--bottom:21px;border-radius:43px}
  .demo-device-top{border-radius:35px 35px 0 0}
  .demo-device-bottom{border-radius:0 0 35px 35px}
@@ -174,7 +174,7 @@ dialog{width:min(540px,calc(100% - 26px));max-height:calc(100% - 26px);padding:0
  .hero-demo figcaption{margin-top:8px}
 }
 @media(max-width:350px){
- .hero-with-demo .hero-demo{width:min(82vw,280px,100%)}
+ .hero-with-demo .hero-demo{width:min(64vw,230px,100%)}
  .demo-device{--bezel:6px;--top:30px;--bottom:18px;border-radius:37px}
  .demo-device-top{border-radius:30px 30px 0 0}
  .demo-device-bottom{border-radius:0 0 30px 30px}
@@ -185,6 +185,16 @@ dialog{width:min(540px,calc(100% - 26px));max-height:calc(100% - 26px);padding:0
 .demo-start{color:#181619;text-decoration:none;box-shadow:0 5px 24px #0003;font-weight:700}
 .demo-start:hover{color:#181619;text-decoration:none}
 @media(max-width:760px){.demo-preview{place-items:center;padding-top:0}.demo-start{font-size:14px;min-height:46px;padding-inline:18px}}
+/* V33: mobile-only compact phone, bounded by both viewport axes. */
+@media(max-width:760px){
+ .hero-with-demo .hero-demo{width:min(64vw,250px,28svh,100%);max-width:250px;margin-inline:auto}
+ .hero-with-demo .demo-device{--bezel:6px;--top:29px;--bottom:17px;border-radius:32px}
+ .hero-with-demo .demo-device-top{border-radius:25px 25px 0 0;padding-inline:11px;font-size:9px}
+ .hero-with-demo .demo-device-top i{width:62px;height:17px}
+ .hero-with-demo .demo-device-bottom{border-radius:0 0 25px 25px}
+ .hero-with-demo .demo-device-bottom span{width:72px;height:4px}
+ .hero-with-demo .demo-start{font-size:13px;min-height:44px;padding-inline:14px}
+}
 </style>
 </head>
 <body id="inicio">
