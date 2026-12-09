@@ -10,60 +10,63 @@
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}@media(max-width:300px){.wrap{width:calc(100% - 22px)}.quick a{font-size:10px}.quick svg{width:18px;height:18px}.item-photo{width:65px;height:65px}.dates button{min-height:29px}}
 .stamps span{min-width:0;--stamp-ink:#60766a;--stamp-paper:#f4f8f4;--stamp-sleeve:#dce7df;--stamp-shoe:#dce7df}.stamps .filled{--stamp-ink:#163c2a;--stamp-paper:#fffaf0;--stamp-sleeve:#dcebd5;--stamp-shoe:#fffaf0}.stamps .coffee-stamp{width:84%;height:84%;display:block;overflow:visible}.stamps span:not(.filled) .coffee-stamp{opacity:.56}
 
-/* V27 — Café Calma: pink, blush and ink. Flat, brand-led cards. */
-:root{--rose:#e85c92;--blush:#fce5ed;--rose-ink:#a12e58;--ink:#181619;--green:#a12e58;--soft:#f7f3f4;--line:#eee5e9;--paper:#fff}
+/* V28 — one brand accent, one feature card, neutral utility surfaces. */
+:root{--rose:#e85c92;--blush:#fce5ed;--rose-ink:#a12e58;--ink:#181619;--green:var(--rose-ink);--soft:#f5f4f4;--line:#eae7e8;--paper:#fff;--muted:#656064}
 body{background:var(--paper)}
 .top{background:#fff;border-color:var(--line)}
 .brand{font-size:23px;letter-spacing:-1.6px}.brand span{color:var(--rose)}
-.top small{color:#71636a}
-.cover{border-radius:15px;background:var(--blush);aspect-ratio:1.85}
-.intro{padding:12px 0 16px}
+.top small{color:var(--muted)}
+.cover{border-radius:12px;background:var(--blush);aspect-ratio:1.85}
+.intro{padding:12px 0 18px}
 .intro h1{font-size:28px;letter-spacing:-1.15px;line-height:1.1}
 .business-meta b{color:var(--ink)}
-.quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 0}
-.quick a,.quick a:first-child{min-height:64px;flex-direction:row;justify-content:flex-start;gap:10px;padding:10px 12px;border-radius:12px;color:var(--ink);background:var(--blush);font-size:12px;font-weight:700;border:0;transition:filter .18s,transform .18s}
-.quick a:first-child{background:var(--rose)}
-.quick a:nth-child(2){background:var(--ink);color:white}
-.quick a:nth-child(3){background:var(--blush)}
-.quick a:nth-child(4){background:#f5f1f3}
-.quick a:hover{filter:brightness(.95)}.quick a:active{transform:scale(.98)}
-.quick svg{width:21px;height:21px;flex:none;stroke-width:1.8}
-.section{border:0;margin:0 0 14px;padding:16px 14px;border-radius:15px;background:white;box-shadow:inset 0 0 0 1px var(--line)}
-.section h2{font-size:21px;letter-spacing:-.7px;font-weight:800;margin-bottom:12px}
-#menu{background:white}
+/* Identical navigation surfaces: same hierarchy for each destination. */
+.quick{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:17px 0 0}
+.quick a,.quick a:first-child{background:var(--soft);color:var(--ink);border:0;border-radius:11px;min-height:65px;gap:7px;font-size:11px;font-weight:650;transition:background .18s,transform .18s}
+.quick a:hover,.quick a:first-child:hover{background:var(--blush);color:var(--ink)}
+.quick a:active{transform:scale(.98)}
+.quick svg{width:21px;height:21px;stroke-width:1.7}
+/* Menu and information remain on the white reading surface. */
+.section{border:0;margin:0;padding:20px 0;background:transparent}
+.section h2{font-size:21px;letter-spacing:-.65px;font-weight:750;margin-bottom:12px}
+#menu,#visita{border-top:1px solid var(--line)}
 .tabs{gap:6px;margin-bottom:8px}
-.tabs button{background:var(--blush);color:var(--ink);border:0;border-radius:999px;min-height:34px;padding:7px 12px;font-weight:650}
+.tabs button{background:var(--soft);color:var(--ink);border:0;border-radius:999px;min-height:34px;padding:7px 12px;font-weight:650}
 .tabs button[aria-pressed=true]{background:var(--ink);color:white}
 .item{padding:13px 0;border-color:var(--line)}
 .item-photo{border-radius:10px}
-#agenda{background:var(--blush);box-shadow:none}
-#agenda .lead{color:#654752}
+/* Booking is utilitarian: a single neutral card, not a second promotion. */
+#agenda{background:var(--soft);padding:17px 13px;border-radius:14px;margin:5px 0 16px}
+#agenda .lead{color:var(--muted)}
 .month button{background:white;color:var(--ink)}
 .dates button{background:transparent;border:0}
 .dates button:not(:disabled):hover{background:#fff}
 .dates button[aria-pressed=true],.dates button[aria-pressed=true]:hover{background:var(--ink);color:white}
-.slots button{border:0;background:white;color:var(--ink);border-radius:8px}
+.slots button{border:0;background:#fff;color:var(--ink);border-radius:8px}
 .slots button[aria-pressed=true]{background:var(--ink);color:white}
+/* Every main action uses the same ink button, as in the reference. */
 .action{background:var(--ink);color:#fff;border-radius:999px;font-size:12px;min-height:43px;transition:transform .18s,background .18s}
-.action:hover:not(:disabled){background:#393137}
+.action:hover:not(:disabled){background:#3b3639}
 .action:active:not(:disabled){transform:scale(.985)}
-.action:disabled{background:#e6cbd5;color:#69545e;opacity:1}
-#club{background:var(--rose);color:var(--ink);box-shadow:none}
-#club .club{background:var(--blush);color:var(--ink);border-radius:12px;padding:13px;margin:0 0 12px}
-#club .eyebrow{color:var(--ink);font-weight:650}
-#club .club strong{color:var(--ink);font-size:32px;font-weight:800;letter-spacing:-1.6px}
-#club .stamps{gap:4px}
-#club .stamps span{background:#fff8fb;border-color:#dcb2c3;--stamp-ink:#896573;--stamp-paper:#fff8fb;--stamp-sleeve:#edc7d6;--stamp-shoe:#edc7d6}
+.action:disabled{background:#dedbdd;color:#655e62;opacity:1}
+.status{color:var(--rose-ink)}
+/* The only large pink surface: Club Calma. No card inside a card. */
+#club{background:var(--blush);color:var(--ink);padding:18px 14px 8px;border-radius:14px;margin:0 0 17px}
+#club .club{background:transparent;color:var(--ink);padding:0;margin:0 0 14px;border:0;border-radius:0}
+#club .eyebrow{color:#5d414e;font-weight:600}
+#club .club strong{color:var(--ink);font-size:32px;font-weight:800;letter-spacing:-1.5px;margin:6px 0 12px}
+#club .stamps{gap:5px}
+#club .stamps span{background:transparent;border:1px solid #ceadba;--stamp-ink:#82606f;--stamp-paper:#fff8fb;--stamp-sleeve:#edd5df;--stamp-shoe:#edd5df}
 #club .stamps .filled{background:var(--rose);border-color:var(--rose);--stamp-ink:#271c24;--stamp-paper:#fff7fa;--stamp-sleeve:#f5a5c1;--stamp-shoe:#fff7fa}
-#club .stamps span:not(.filled) .coffee-stamp{opacity:.65}
-#club #club-status{color:#563b47}
-#club #stamp:disabled{background:#fce5ed;color:var(--ink)}
-#club #reset{color:var(--ink);font-weight:600;min-height:36px;text-underline-offset:3px}
-#visita{background:var(--ink);color:white;box-shadow:none}
-#visita .demo{color:#dfcdd5}
-#visita .info b{color:#f4b4cd}
+#club .stamps span:not(.filled) .coffee-stamp{opacity:.62}
+#club #club-status{color:#5d414e}
+#club #stamp:disabled{background:#e4c7d3;color:#5d414e}
+#club #reset{color:#5d414e;font-size:11px;font-weight:500;min-height:36px;text-underline-offset:3px}
+#visita{background:white;color:var(--ink)}
+#visita .demo{color:var(--muted)}
+#visita .info b{color:var(--ink)}
 .foot{border-color:var(--line)}
-@media(max-width:300px){.quick a,.quick a:first-child{font-size:11px;gap:7px;padding:9px}.quick svg{width:18px;height:18px}.section{padding:14px 11px}.tabs button{padding:7px 10px;font-size:11px}#club .club{padding:11px}}
+@media(max-width:300px){.quick a,.quick a:first-child{font-size:10px;min-height:59px}.quick svg{width:18px;height:18px}#agenda,#club{padding-inline:11px}.tabs button{padding:7px 10px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.quick a,.action{transition:none}}
 </style></head>
 <body id="inicio">
